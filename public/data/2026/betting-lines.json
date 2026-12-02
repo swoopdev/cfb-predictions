@@ -6,8 +6,8 @@
       "gameId": 401869533,
       "favored": "home",
       "spread": 2.5,
-      "homeMoneyline": -142,
-      "awayMoneyline": 120,
+      "homeMoneyline": -148,
+      "awayMoneyline": 124,
       "openFavored": "home",
       "openSpread": 2.5
     },
@@ -33,8 +33,8 @@
       "gameId": 401869545,
       "favored": "home",
       "spread": 9.5,
-      "homeMoneyline": -375,
-      "awayMoneyline": 295,
+      "homeMoneyline": -345,
+      "awayMoneyline": 275,
       "openFavored": "home",
       "openSpread": 9.5
     },
@@ -50,18 +50,90 @@
     {
       "gameId": 401869532,
       "favored": "home",
-      "spread": 7.5,
-      "homeMoneyline": -305,
-      "awayMoneyline": 245,
+      "spread": 7,
+      "homeMoneyline": -278,
+      "awayMoneyline": 225,
       "openFavored": "home",
       "openSpread": 7.5
+    },
+    {
+      "gameId": 401934104,
+      "favored": "away",
+      "spread": 7.5,
+      "homeMoneyline": 250,
+      "awayMoneyline": -330,
+      "openFavored": "away",
+      "openSpread": 7.5
+    },
+    {
+      "gameId": 401934110,
+      "favored": "home",
+      "spread": 11.5,
+      "homeMoneyline": -451,
+      "awayMoneyline": 327,
+      "openFavored": "home",
+      "openSpread": 11.5
+    },
+    {
+      "gameId": 401934108,
+      "favored": "away",
+      "spread": 1.5,
+      "homeMoneyline": -101,
+      "awayMoneyline": -123,
+      "openFavored": "away",
+      "openSpread": 1.5
+    },
+    {
+      "gameId": 401934109,
+      "favored": "home",
+      "spread": 16.5,
+      "homeMoneyline": -800,
+      "awayMoneyline": 509,
+      "openFavored": "home",
+      "openSpread": 16.5
+    },
+    {
+      "gameId": 401934105,
+      "favored": "home",
+      "spread": 18.5,
+      "homeMoneyline": -1020,
+      "awayMoneyline": 600,
+      "openFavored": "home",
+      "openSpread": 18.5
+    },
+    {
+      "gameId": 401934107,
+      "favored": "home",
+      "spread": 20.5,
+      "homeMoneyline": -1520,
+      "awayMoneyline": 770,
+      "openFavored": "home",
+      "openSpread": 20.5
+    },
+    {
+      "gameId": 401934106,
+      "favored": "home",
+      "spread": 6.5,
+      "homeMoneyline": -230,
+      "awayMoneyline": 181,
+      "openFavored": "home",
+      "openSpread": 6.5
+    },
+    {
+      "gameId": 401934103,
+      "favored": "home",
+      "spread": 9.5,
+      "homeMoneyline": -375,
+      "awayMoneyline": 280,
+      "openFavored": "home",
+      "openSpread": 9.5
     },
     {
       "gameId": 401874049,
       "favored": "home",
       "spread": 7,
-      "homeMoneyline": -270,
-      "awayMoneyline": 220,
+      "homeMoneyline": -285,
+      "awayMoneyline": 230,
       "openFavored": "home",
       "openSpread": 7
     },
@@ -78,8 +150,8 @@
       "gameId": 401869542,
       "favored": "home",
       "spread": 16.5,
-      "homeMoneyline": -750,
-      "awayMoneyline": 525,
+      "homeMoneyline": -800,
+      "awayMoneyline": 550,
       "openFavored": "home",
       "openSpread": 15.5
     },
@@ -91,6 +163,15 @@
       "awayMoneyline": 140,
       "openFavored": "home",
       "openSpread": 3
+    },
+    {
+      "gameId": 401872642,
+      "favored": "home",
+      "spread": 1.5,
+      "homeMoneyline": -120,
+      "awayMoneyline": -104,
+      "openFavored": "home",
+      "openSpread": 1.5
     }
   ]
 }

@@ -6,15 +6,15 @@
       "gameId": 401869533,
       "favored": "home",
       "spread": 1.5,
-      "homeMoneyline": -120,
-      "awayMoneyline": 100,
+      "homeMoneyline": -115,
+      "awayMoneyline": -105,
       "openFavored": "home",
       "openSpread": 2.5
     },
     {
       "gameId": 401869536,
       "favored": "away",
-      "spread": 7.5,
+      "spread": 8,
       "homeMoneyline": 255,
       "awayMoneyline": -310,
       "openFavored": "away",
@@ -32,7 +32,7 @@
     {
       "gameId": 401869545,
       "favored": "home",
-      "spread": 7.5,
+      "spread": 8.5,
       "homeMoneyline": -345,
       "awayMoneyline": 275,
       "openFavored": "home",
@@ -41,7 +41,7 @@
     {
       "gameId": 401869534,
       "favored": "home",
-      "spread": 13.5,
+      "spread": 14.5,
       "homeMoneyline": -625,
       "awayMoneyline": 460,
       "openFavored": "home",
@@ -51,8 +51,8 @@
       "gameId": 401869532,
       "favored": "home",
       "spread": 4.5,
-      "homeMoneyline": -205,
-      "awayMoneyline": 170,
+      "homeMoneyline": -198,
+      "awayMoneyline": 164,
       "openFavored": "home",
       "openSpread": 7.5
     },
@@ -60,17 +60,17 @@
       "gameId": 401934104,
       "favored": "away",
       "spread": 7,
-      "homeMoneyline": 250,
-      "awayMoneyline": -331,
+      "homeMoneyline": 214,
+      "awayMoneyline": -277,
       "openFavored": "away",
       "openSpread": 7.5
     },
     {
       "gameId": 401934110,
       "favored": "home",
-      "spread": 11.5,
-      "homeMoneyline": -451,
-      "awayMoneyline": 327,
+      "spread": 12.5,
+      "homeMoneyline": -464,
+      "awayMoneyline": 334,
       "openFavored": "home",
       "openSpread": 11.5
     },
@@ -78,26 +78,26 @@
       "gameId": 401934108,
       "favored": "away",
       "spread": 1.5,
-      "homeMoneyline": -101,
-      "awayMoneyline": -123,
+      "homeMoneyline": -113,
+      "awayMoneyline": -110,
       "openFavored": "away",
       "openSpread": 1.5
     },
     {
       "gameId": 401934109,
       "favored": "home",
-      "spread": 15.5,
-      "homeMoneyline": -800,
-      "awayMoneyline": 509,
+      "spread": 17.5,
+      "homeMoneyline": -1540,
+      "awayMoneyline": 770,
       "openFavored": "home",
       "openSpread": 16.5
     },
     {
       "gameId": 401934105,
       "favored": "home",
-      "spread": 18.5,
-      "homeMoneyline": -1320,
-      "awayMoneyline": 710,
+      "spread": 19.5,
+      "homeMoneyline": -2100,
+      "awayMoneyline": 910,
       "openFavored": "home",
       "openSpread": 18.5
     },
@@ -105,8 +105,8 @@
       "gameId": 401934107,
       "favored": "home",
       "spread": 20.5,
-      "homeMoneyline": -1520,
-      "awayMoneyline": 770,
+      "homeMoneyline": -1620,
+      "awayMoneyline": 800,
       "openFavored": "home",
       "openSpread": 20.5
     },
@@ -114,7 +114,7 @@
       "gameId": 401934106,
       "favored": "home",
       "spread": 7,
-      "homeMoneyline": -266,
+      "homeMoneyline": -265,
       "awayMoneyline": 206,
       "openFavored": "home",
       "openSpread": 6.5
@@ -123,8 +123,8 @@
       "gameId": 401934103,
       "favored": "home",
       "spread": 7.5,
-      "homeMoneyline": -375,
-      "awayMoneyline": 279,
+      "homeMoneyline": -352,
+      "awayMoneyline": 265,
       "openFavored": "home",
       "openSpread": 9.5
     },
@@ -138,15 +138,6 @@
       "openSpread": 6.5
     },
     {
-      "gameId": 401869535,
-      "favored": "home",
-      "spread": 11.5,
-      "homeMoneyline": -500,
-      "awayMoneyline": 380,
-      "openFavored": "home",
-      "openSpread": 12.5
-    },
-    {
       "gameId": 401869542,
       "favored": "home",
       "spread": 17.5,
@@ -156,20 +147,29 @@
       "openSpread": 15.5
     },
     {
+      "gameId": 401869535,
+      "favored": "home",
+      "spread": 13.5,
+      "homeMoneyline": -520,
+      "awayMoneyline": 390,
+      "openFavored": "home",
+      "openSpread": 12.5
+    },
+    {
       "gameId": 401858318,
       "favored": "home",
       "spread": 3,
-      "homeMoneyline": -155,
-      "awayMoneyline": 130,
+      "homeMoneyline": -162,
+      "awayMoneyline": 136,
       "openFavored": "home",
       "openSpread": 3
     },
     {
       "gameId": 401872642,
       "favored": "home",
-      "spread": 2.5,
-      "homeMoneyline": -129,
-      "awayMoneyline": 104,
+      "spread": 1.5,
+      "homeMoneyline": -130,
+      "awayMoneyline": 105,
       "openFavored": "home",
       "openSpread": 1.5
     }

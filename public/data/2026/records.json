@@ -4389,10 +4389,10 @@
     },
     {
       "teamId": 202,
-      "expectedWins": 7.438604351133108,
+      "expectedWins": 7.773300256580114,
       "total": {
-        "games": 12,
-        "wins": 7,
+        "games": 13,
+        "wins": 8,
         "losses": 5,
         "ties": 0
       },
@@ -4415,8 +4415,8 @@
         "ties": 0
       },
       "neutralSiteGames": {
-        "games": 0,
-        "wins": 0,
+        "games": 1,
+        "wins": 1,
         "losses": 0,
         "ties": 0
       }
@@ -7143,11 +7143,11 @@
     },
     {
       "teamId": 338,
-      "expectedWins": 5.999931923113763,
+      "expectedWins": 6.665236017666757,
       "total": {
-        "games": 12,
+        "games": 13,
         "wins": 6,
-        "losses": 6,
+        "losses": 7,
         "ties": 0
       },
       "conferenceGames": {
@@ -7169,9 +7169,9 @@
         "ties": 0
       },
       "neutralSiteGames": {
-        "games": 0,
+        "games": 1,
         "wins": 0,
-        "losses": 0,
+        "losses": 1,
         "ties": 0
       }
     },

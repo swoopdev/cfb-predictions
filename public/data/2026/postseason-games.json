@@ -12,9 +12,9 @@
       "conferenceGame": false,
       "neutralSite": false,
       "venueId": 3801,
-      "completed": false,
-      "homePoints": null,
-      "awayPoints": null,
+      "completed": true,
+      "homePoints": 31,
+      "awayPoints": 21,
       "notes": "College Football Playoff First Round Game"
     },
     {
@@ -64,6 +64,22 @@
       "homePoints": null,
       "awayPoints": null,
       "notes": "College Football Playoff First Round Game"
+    },
+    {
+      "id": 401874342,
+      "week": 1,
+      "seasonType": "postseason",
+      "homeId": 61,
+      "homeTeam": "Georgia",
+      "awayId": 252,
+      "awayTeam": "BYU",
+      "conferenceGame": false,
+      "neutralSite": true,
+      "venueId": 5348,
+      "completed": false,
+      "homePoints": null,
+      "awayPoints": null,
+      "notes": "College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl"
     },
     {
       "id": 401874395,
@@ -140,9 +156,9 @@
       "conferenceGame": false,
       "neutralSite": false,
       "venueId": 3715,
-      "completed": false,
-      "homePoints": null,
-      "awayPoints": null,
+      "completed": true,
+      "homePoints": 17,
+      "awayPoints": 42,
       "notes": "CURE Auto Insurance Boca Raton Bowl"
     },
     {
@@ -156,9 +172,9 @@
       "conferenceGame": false,
       "neutralSite": true,
       "venueId": 3886,
-      "completed": false,
-      "homePoints": null,
-      "awayPoints": null,
+      "completed": true,
+      "homePoints": 37,
+      "awayPoints": 27,
       "notes": "Union Home Mortgage Gasparilla Bowl"
     },
     {

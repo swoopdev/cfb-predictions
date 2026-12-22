@@ -8309,7 +8309,7 @@
       "position": "LB",
       "category": "defensive",
       "statType": "QB HUR",
-      "stat": "1",
+      "stat": "2",
       "jersey": 16
     },
     {
@@ -8329,7 +8329,7 @@
       "position": "LB",
       "category": "defensive",
       "statType": "SOLO",
-      "stat": "23",
+      "stat": "28",
       "jersey": 16
     },
     {
@@ -8349,7 +8349,7 @@
       "position": "LB",
       "category": "defensive",
       "statType": "TFL",
-      "stat": "5.5",
+      "stat": "8.0",
       "jersey": 16
     },
     {
@@ -8359,7 +8359,7 @@
       "position": "LB",
       "category": "defensive",
       "statType": "TOT",
-      "stat": "71",
+      "stat": "82",
       "jersey": 16
     },
     {
@@ -9339,7 +9339,7 @@
       "position": "RB",
       "category": "rushing",
       "statType": "CAR",
-      "stat": "9",
+      "stat": "13",
       "jersey": 0
     },
     {
@@ -9369,7 +9369,7 @@
       "position": "RB",
       "category": "rushing",
       "statType": "YDS",
-      "stat": "36",
+      "stat": "45",
       "jersey": 0
     },
     {
@@ -9379,7 +9379,7 @@
       "position": "RB",
       "category": "rushing",
       "statType": "YPC",
-      "stat": "4.0",
+      "stat": "3.5",
       "jersey": 0
     },
     {
@@ -31739,7 +31739,7 @@
       "position": "DT",
       "category": "defensive",
       "statType": "TOT",
-      "stat": "8",
+      "stat": "9",
       "jersey": 90
     },
     {
@@ -38709,7 +38709,7 @@
       "position": "LB",
       "category": "defensive",
       "statType": "QB HUR",
-      "stat": "1",
+      "stat": "2",
       "jersey": null
     },
     {
@@ -38729,7 +38729,7 @@
       "position": "LB",
       "category": "defensive",
       "statType": "SOLO",
-      "stat": "15",
+      "stat": "20",
       "jersey": null
     },
     {
@@ -38749,7 +38749,7 @@
       "position": "LB",
       "category": "defensive",
       "statType": "TFL",
-      "stat": "3.0",
+      "stat": "3.5",
       "jersey": null
     },
     {
@@ -38759,7 +38759,7 @@
       "position": "LB",
       "category": "defensive",
       "statType": "TOT",
-      "stat": "49",
+      "stat": "57",
       "jersey": null
     },
     {
@@ -40229,7 +40229,7 @@
       "position": "LB",
       "category": "defensive",
       "statType": "QB HUR",
-      "stat": "1",
+      "stat": "2",
       "jersey": 47
     },
     {
@@ -40249,7 +40249,7 @@
       "position": "LB",
       "category": "defensive",
       "statType": "SOLO",
-      "stat": "17",
+      "stat": "20",
       "jersey": 47
     },
     {
@@ -40279,7 +40279,7 @@
       "position": "LB",
       "category": "defensive",
       "statType": "TOT",
-      "stat": "64",
+      "stat": "70",
       "jersey": 47
     },
     {
@@ -46159,16 +46159,6 @@
       "position": "DL",
       "category": "defensive",
       "statType": "PD",
-      "stat": "1",
-      "jersey": 5
-    },
-    {
-      "playerId": "4794105",
-      "player": "Donterry Russell",
-      "teamId": 326,
-      "position": "DL",
-      "category": "defensive",
-      "statType": "QB HUR",
       "stat": "2",
       "jersey": 5
     },
@@ -46178,8 +46168,18 @@
       "teamId": 326,
       "position": "DL",
       "category": "defensive",
+      "statType": "QB HUR",
+      "stat": "3",
+      "jersey": 5
+    },
+    {
+      "playerId": "4794105",
+      "player": "Donterry Russell",
+      "teamId": 326,
+      "position": "DL",
+      "category": "defensive",
       "statType": "SACKS",
-      "stat": "2.5",
+      "stat": "3.5",
       "jersey": 5
     },
     {
@@ -46189,7 +46189,7 @@
       "position": "DL",
       "category": "defensive",
       "statType": "SOLO",
-      "stat": "10",
+      "stat": "14",
       "jersey": 5
     },
     {
@@ -46209,7 +46209,7 @@
       "position": "DL",
       "category": "defensive",
       "statType": "TFL",
-      "stat": "3.0",
+      "stat": "5.5",
       "jersey": 5
     },
     {
@@ -46219,7 +46219,7 @@
       "position": "DL",
       "category": "defensive",
       "statType": "TOT",
-      "stat": "33",
+      "stat": "38",
       "jersey": 5
     },
     {
@@ -57559,7 +57559,7 @@
       "position": "DL",
       "category": "defensive",
       "statType": "SOLO",
-      "stat": "6",
+      "stat": "8",
       "jersey": 98
     },
     {
@@ -57579,7 +57579,7 @@
       "position": "DL",
       "category": "defensive",
       "statType": "TFL",
-      "stat": "1.5",
+      "stat": "2.5",
       "jersey": 98
     },
     {
@@ -57589,7 +57589,7 @@
       "position": "DL",
       "category": "defensive",
       "statType": "TOT",
-      "stat": "18",
+      "stat": "21",
       "jersey": 98
     },
     {
@@ -66629,7 +66629,7 @@
       "position": "DE",
       "category": "defensive",
       "statType": "SOLO",
-      "stat": "8",
+      "stat": "9",
       "jersey": 31
     },
     {
@@ -66659,7 +66659,7 @@
       "position": "DE",
       "category": "defensive",
       "statType": "TOT",
-      "stat": "13",
+      "stat": "14",
       "jersey": 31
     },
     {
@@ -68929,7 +68929,7 @@
       "position": "LB",
       "category": "defensive",
       "statType": "PD",
-      "stat": "0",
+      "stat": "1",
       "jersey": 12
     },
     {
@@ -68959,7 +68959,7 @@
       "position": "LB",
       "category": "defensive",
       "statType": "SOLO",
-      "stat": "40",
+      "stat": "45",
       "jersey": 12
     },
     {
@@ -68979,7 +68979,7 @@
       "position": "LB",
       "category": "defensive",
       "statType": "TFL",
-      "stat": "7.0",
+      "stat": "8.0",
       "jersey": 12
     },
     {
@@ -68989,7 +68989,7 @@
       "position": "LB",
       "category": "defensive",
       "statType": "TOT",
-      "stat": "67",
+      "stat": "74",
       "jersey": 12
     },
     {
@@ -130919,7 +130919,7 @@
       "position": "RB",
       "category": "kickReturns",
       "statType": "AVG",
-      "stat": "19.2",
+      "stat": "20.8",
       "jersey": 5
     },
     {
@@ -130939,7 +130939,7 @@
       "position": "RB",
       "category": "kickReturns",
       "statType": "NO",
-      "stat": "13",
+      "stat": "16",
       "jersey": 5
     },
     {
@@ -130959,7 +130959,7 @@
       "position": "RB",
       "category": "kickReturns",
       "statType": "YDS",
-      "stat": "250",
+      "stat": "333",
       "jersey": 5
     },
     {
@@ -136987,9 +136987,39 @@
       "player": "Cole Cabana",
       "teamId": 2711,
       "position": "RB",
+      "category": "fumbles",
+      "statType": "FUM",
+      "stat": "1",
+      "jersey": 4
+    },
+    {
+      "playerId": "4917858",
+      "player": "Cole Cabana",
+      "teamId": 2711,
+      "position": "RB",
+      "category": "fumbles",
+      "statType": "LOST",
+      "stat": "1",
+      "jersey": 4
+    },
+    {
+      "playerId": "4917858",
+      "player": "Cole Cabana",
+      "teamId": 2711,
+      "position": "RB",
+      "category": "fumbles",
+      "statType": "REC",
+      "stat": "0",
+      "jersey": 4
+    },
+    {
+      "playerId": "4917858",
+      "player": "Cole Cabana",
+      "teamId": 2711,
+      "position": "RB",
       "category": "puntReturns",
       "statType": "AVG",
-      "stat": "4.0",
+      "stat": "3.6",
       "jersey": 4
     },
     {
@@ -137009,7 +137039,7 @@
       "position": "RB",
       "category": "puntReturns",
       "statType": "NO",
-      "stat": "6",
+      "stat": "7",
       "jersey": 4
     },
     {
@@ -137029,7 +137059,7 @@
       "position": "RB",
       "category": "puntReturns",
       "statType": "YDS",
-      "stat": "24",
+      "stat": "25",
       "jersey": 4
     },
     {
@@ -137049,7 +137079,7 @@
       "position": "RB",
       "category": "receiving",
       "statType": "REC",
-      "stat": "7",
+      "stat": "10",
       "jersey": 4
     },
     {
@@ -137059,7 +137089,7 @@
       "position": "RB",
       "category": "receiving",
       "statType": "TD",
-      "stat": "0",
+      "stat": "1",
       "jersey": 4
     },
     {
@@ -137069,7 +137099,7 @@
       "position": "RB",
       "category": "receiving",
       "statType": "YDS",
-      "stat": "50",
+      "stat": "87",
       "jersey": 4
     },
     {
@@ -137079,7 +137109,7 @@
       "position": "RB",
       "category": "receiving",
       "statType": "YPR",
-      "stat": "7.1",
+      "stat": "8.7",
       "jersey": 4
     },
     {
@@ -137089,7 +137119,7 @@
       "position": "RB",
       "category": "rushing",
       "statType": "CAR",
-      "stat": "50",
+      "stat": "57",
       "jersey": 4
     },
     {
@@ -137119,7 +137149,7 @@
       "position": "RB",
       "category": "rushing",
       "statType": "YDS",
-      "stat": "347",
+      "stat": "350",
       "jersey": 4
     },
     {
@@ -137129,7 +137159,7 @@
       "position": "RB",
       "category": "rushing",
       "statType": "YPC",
-      "stat": "6.9",
+      "stat": "6.1",
       "jersey": 4
     },
     {
@@ -168869,7 +168899,7 @@
       "position": "WR",
       "category": "receiving",
       "statType": "REC",
-      "stat": "31",
+      "stat": "33",
       "jersey": 7
     },
     {
@@ -168889,7 +168919,7 @@
       "position": "WR",
       "category": "receiving",
       "statType": "YDS",
-      "stat": "351",
+      "stat": "377",
       "jersey": 7
     },
     {
@@ -168899,7 +168929,7 @@
       "position": "WR",
       "category": "receiving",
       "statType": "YPR",
-      "stat": "11.3",
+      "stat": "11.4",
       "jersey": 7
     },
     {
@@ -175179,7 +175209,7 @@
       "position": "DB",
       "category": "defensive",
       "statType": "SOLO",
-      "stat": "29",
+      "stat": "36",
       "jersey": 19
     },
     {
@@ -175209,7 +175239,7 @@
       "position": "DB",
       "category": "defensive",
       "statType": "TOT",
-      "stat": "53",
+      "stat": "61",
       "jersey": 19
     },
     {
@@ -175849,7 +175879,7 @@
       "position": "DB",
       "category": "defensive",
       "statType": "SOLO",
-      "stat": "20",
+      "stat": "21",
       "jersey": 26
     },
     {
@@ -175879,7 +175909,7 @@
       "position": "DB",
       "category": "defensive",
       "statType": "TOT",
-      "stat": "28",
+      "stat": "31",
       "jersey": 26
     },
     {
@@ -177926,7 +177956,7 @@
       "playerId": "5078048",
       "player": "Isaac Lucas",
       "teamId": 21,
-      "position": "LB",
+      "position": "OL",
       "category": "defensive",
       "statType": "PD",
       "stat": "0",
@@ -177936,7 +177966,7 @@
       "playerId": "5078048",
       "player": "Isaac Lucas",
       "teamId": 21,
-      "position": "LB",
+      "position": "OL",
       "category": "defensive",
       "statType": "QB HUR",
       "stat": "0",
@@ -177946,7 +177976,7 @@
       "playerId": "5078048",
       "player": "Isaac Lucas",
       "teamId": 21,
-      "position": "LB",
+      "position": "OL",
       "category": "defensive",
       "statType": "SACKS",
       "stat": "0",
@@ -177956,7 +177986,7 @@
       "playerId": "5078048",
       "player": "Isaac Lucas",
       "teamId": 21,
-      "position": "LB",
+      "position": "OL",
       "category": "defensive",
       "statType": "SOLO",
       "stat": "1",
@@ -177966,7 +177996,7 @@
       "playerId": "5078048",
       "player": "Isaac Lucas",
       "teamId": 21,
-      "position": "LB",
+      "position": "OL",
       "category": "defensive",
       "statType": "TD",
       "stat": "0",
@@ -177976,7 +178006,7 @@
       "playerId": "5078048",
       "player": "Isaac Lucas",
       "teamId": 21,
-      "position": "LB",
+      "position": "OL",
       "category": "defensive",
       "statType": "TFL",
       "stat": "0",
@@ -177986,7 +178016,7 @@
       "playerId": "5078048",
       "player": "Isaac Lucas",
       "teamId": 21,
-      "position": "LB",
+      "position": "OL",
       "category": "defensive",
       "statType": "TOT",
       "stat": "1",
@@ -235959,7 +235989,7 @@
       "position": "DL",
       "category": "defensive",
       "statType": "QB HUR",
-      "stat": "1",
+      "stat": "2",
       "jersey": 44
     },
     {
@@ -235979,7 +236009,7 @@
       "position": "DL",
       "category": "defensive",
       "statType": "SOLO",
-      "stat": "6",
+      "stat": "7",
       "jersey": 44
     },
     {
@@ -235999,7 +236029,7 @@
       "position": "DL",
       "category": "defensive",
       "statType": "TFL",
-      "stat": "3.0",
+      "stat": "3.5",
       "jersey": 44
     },
     {
@@ -236009,7 +236039,7 @@
       "position": "DL",
       "category": "defensive",
       "statType": "TOT",
-      "stat": "20",
+      "stat": "23",
       "jersey": 44
     },
     {
@@ -242779,7 +242809,7 @@
       "position": "LB",
       "category": "defensive",
       "statType": "SOLO",
-      "stat": "3",
+      "stat": "4",
       "jersey": 21
     },
     {
@@ -242809,7 +242839,37 @@
       "position": "LB",
       "category": "defensive",
       "statType": "TOT",
-      "stat": "6",
+      "stat": "7",
+      "jersey": 21
+    },
+    {
+      "playerId": "5085348",
+      "player": "Jordan Sample",
+      "teamId": 326,
+      "position": "LB",
+      "category": "fumbles",
+      "statType": "FUM",
+      "stat": "0",
+      "jersey": 21
+    },
+    {
+      "playerId": "5085348",
+      "player": "Jordan Sample",
+      "teamId": 326,
+      "position": "LB",
+      "category": "fumbles",
+      "statType": "LOST",
+      "stat": "0",
+      "jersey": 21
+    },
+    {
+      "playerId": "5085348",
+      "player": "Jordan Sample",
+      "teamId": 326,
+      "position": "LB",
+      "category": "fumbles",
+      "statType": "REC",
+      "stat": "1",
       "jersey": 21
     },
     {
@@ -243989,7 +244049,7 @@
       "position": "TE",
       "category": "receiving",
       "statType": "REC",
-      "stat": "14",
+      "stat": "15",
       "jersey": 18
     },
     {
@@ -244009,7 +244069,7 @@
       "position": "TE",
       "category": "receiving",
       "statType": "YDS",
-      "stat": "198",
+      "stat": "204",
       "jersey": 18
     },
     {
@@ -244019,7 +244079,7 @@
       "position": "TE",
       "category": "receiving",
       "statType": "YPR",
-      "stat": "14.1",
+      "stat": "13.6",
       "jersey": 18
     },
     {
@@ -250119,7 +250179,7 @@
       "position": "CB",
       "category": "defensive",
       "statType": "PD",
-      "stat": "3",
+      "stat": "4",
       "jersey": 8
     },
     {
@@ -250149,7 +250209,7 @@
       "position": "CB",
       "category": "defensive",
       "statType": "SOLO",
-      "stat": "27",
+      "stat": "28",
       "jersey": 8
     },
     {
@@ -250179,7 +250239,7 @@
       "position": "CB",
       "category": "defensive",
       "statType": "TOT",
-      "stat": "45",
+      "stat": "46",
       "jersey": 8
     },
     {
@@ -258749,7 +258809,7 @@
       "position": "RB",
       "category": "receiving",
       "statType": "REC",
-      "stat": "26",
+      "stat": "28",
       "jersey": 4
     },
     {
@@ -258769,7 +258829,7 @@
       "position": "RB",
       "category": "receiving",
       "statType": "YDS",
-      "stat": "192",
+      "stat": "213",
       "jersey": 4
     },
     {
@@ -258779,7 +258839,7 @@
       "position": "RB",
       "category": "receiving",
       "statType": "YPR",
-      "stat": "7.4",
+      "stat": "7.6",
       "jersey": 4
     },
     {
@@ -258789,7 +258849,7 @@
       "position": "RB",
       "category": "rushing",
       "statType": "CAR",
-      "stat": "212",
+      "stat": "233",
       "jersey": 4
     },
     {
@@ -258809,7 +258869,7 @@
       "position": "RB",
       "category": "rushing",
       "statType": "TD",
-      "stat": "7",
+      "stat": "11",
       "jersey": 4
     },
     {
@@ -258819,7 +258879,7 @@
       "position": "RB",
       "category": "rushing",
       "statType": "YDS",
-      "stat": "1428",
+      "stat": "1602",
       "jersey": 4
     },
     {
@@ -258829,7 +258889,7 @@
       "position": "RB",
       "category": "rushing",
       "statType": "YPC",
-      "stat": "6.7",
+      "stat": "6.9",
       "jersey": 4
     },
     {
@@ -274943,6 +275003,76 @@
       "jersey": 43
     },
     {
+      "playerId": "5096519",
+      "player": "Michael James",
+      "teamId": 326,
+      "position": "PK",
+      "category": "kicking",
+      "statType": "FGA",
+      "stat": "0",
+      "jersey": 43
+    },
+    {
+      "playerId": "5096519",
+      "player": "Michael James",
+      "teamId": 326,
+      "position": "PK",
+      "category": "kicking",
+      "statType": "FGM",
+      "stat": "0",
+      "jersey": 43
+    },
+    {
+      "playerId": "5096519",
+      "player": "Michael James",
+      "teamId": 326,
+      "position": "PK",
+      "category": "kicking",
+      "statType": "LONG",
+      "stat": "0",
+      "jersey": 43
+    },
+    {
+      "playerId": "5096519",
+      "player": "Michael James",
+      "teamId": 326,
+      "position": "PK",
+      "category": "kicking",
+      "statType": "PCT",
+      "stat": "0",
+      "jersey": 43
+    },
+    {
+      "playerId": "5096519",
+      "player": "Michael James",
+      "teamId": 326,
+      "position": "PK",
+      "category": "kicking",
+      "statType": "PTS",
+      "stat": "1",
+      "jersey": 43
+    },
+    {
+      "playerId": "5096519",
+      "player": "Michael James",
+      "teamId": 326,
+      "position": "PK",
+      "category": "kicking",
+      "statType": "XPA",
+      "stat": "1",
+      "jersey": 43
+    },
+    {
+      "playerId": "5096519",
+      "player": "Michael James",
+      "teamId": 326,
+      "position": "PK",
+      "category": "kicking",
+      "statType": "XPM",
+      "stat": "1",
+      "jersey": 43
+    },
+    {
       "playerId": "5096845",
       "player": "Eli Potts",
       "teamId": 154,
@@ -275809,7 +275939,7 @@
       "position": "S",
       "category": "defensive",
       "statType": "SOLO",
-      "stat": "7",
+      "stat": "9",
       "jersey": 26
     },
     {
@@ -275829,7 +275959,7 @@
       "position": "S",
       "category": "defensive",
       "statType": "TFL",
-      "stat": "0",
+      "stat": "0.5",
       "jersey": 26
     },
     {
@@ -275839,7 +275969,7 @@
       "position": "S",
       "category": "defensive",
       "statType": "TOT",
-      "stat": "16",
+      "stat": "22",
       "jersey": 26
     },
     {
@@ -293627,9 +293757,39 @@
       "player": "Jake Simpson",
       "teamId": 326,
       "position": "TE",
+      "category": "fumbles",
+      "statType": "FUM",
+      "stat": "1",
+      "jersey": 88
+    },
+    {
+      "playerId": "5121615",
+      "player": "Jake Simpson",
+      "teamId": 326,
+      "position": "TE",
+      "category": "fumbles",
+      "statType": "LOST",
+      "stat": "1",
+      "jersey": 88
+    },
+    {
+      "playerId": "5121615",
+      "player": "Jake Simpson",
+      "teamId": 326,
+      "position": "TE",
+      "category": "fumbles",
+      "statType": "REC",
+      "stat": "0",
+      "jersey": 88
+    },
+    {
+      "playerId": "5121615",
+      "player": "Jake Simpson",
+      "teamId": 326,
+      "position": "TE",
       "category": "kickReturns",
       "statType": "AVG",
-      "stat": "9.0",
+      "stat": "7.5",
       "jersey": 88
     },
     {
@@ -293649,7 +293809,7 @@
       "position": "TE",
       "category": "kickReturns",
       "statType": "NO",
-      "stat": "1",
+      "stat": "2",
       "jersey": 88
     },
     {
@@ -293669,7 +293829,7 @@
       "position": "TE",
       "category": "kickReturns",
       "statType": "YDS",
-      "stat": "9",
+      "stat": "15",
       "jersey": 88
     },
     {
@@ -318829,7 +318989,7 @@
       "position": "WR",
       "category": "defensive",
       "statType": "TD",
-      "stat": "0",
+      "stat": "1",
       "jersey": 3
     },
     {
@@ -318850,6 +319010,36 @@
       "category": "defensive",
       "statType": "TOT",
       "stat": "1",
+      "jersey": 3
+    },
+    {
+      "playerId": "5138042",
+      "player": "Zechariah Sample",
+      "teamId": 326,
+      "position": "WR",
+      "category": "fumbles",
+      "statType": "FUM",
+      "stat": "1",
+      "jersey": 3
+    },
+    {
+      "playerId": "5138042",
+      "player": "Zechariah Sample",
+      "teamId": 326,
+      "position": "WR",
+      "category": "fumbles",
+      "statType": "LOST",
+      "stat": "0",
+      "jersey": 3
+    },
+    {
+      "playerId": "5138042",
+      "player": "Zechariah Sample",
+      "teamId": 326,
+      "position": "WR",
+      "category": "fumbles",
+      "statType": "REC",
+      "stat": "0",
       "jersey": 3
     },
     {
@@ -318909,7 +319099,7 @@
       "position": "WR",
       "category": "puntReturns",
       "statType": "AVG",
-      "stat": "9.3",
+      "stat": "18.5",
       "jersey": 3
     },
     {
@@ -318919,7 +319109,7 @@
       "position": "WR",
       "category": "puntReturns",
       "statType": "LONG",
-      "stat": "24",
+      "stat": "77",
       "jersey": 3
     },
     {
@@ -318929,7 +319119,7 @@
       "position": "WR",
       "category": "puntReturns",
       "statType": "NO",
-      "stat": "8",
+      "stat": "11",
       "jersey": 3
     },
     {
@@ -318939,7 +319129,7 @@
       "position": "WR",
       "category": "puntReturns",
       "statType": "TD",
-      "stat": "0",
+      "stat": "1",
       "jersey": 3
     },
     {
@@ -318949,7 +319139,7 @@
       "position": "WR",
       "category": "puntReturns",
       "statType": "YDS",
-      "stat": "74",
+      "stat": "204",
       "jersey": 3
     },
     {
@@ -318969,7 +319159,7 @@
       "position": "WR",
       "category": "receiving",
       "statType": "REC",
-      "stat": "26",
+      "stat": "29",
       "jersey": 3
     },
     {
@@ -318989,7 +319179,7 @@
       "position": "WR",
       "category": "receiving",
       "statType": "YDS",
-      "stat": "510",
+      "stat": "563",
       "jersey": 3
     },
     {
@@ -318999,7 +319189,7 @@
       "position": "WR",
       "category": "receiving",
       "statType": "YPR",
-      "stat": "19.6",
+      "stat": "19.4",
       "jersey": 3
     },
     {
@@ -353919,7 +354109,7 @@
       "position": "QB",
       "category": "passing",
       "statType": "ATT",
-      "stat": "8",
+      "stat": "36",
       "jersey": 13
     },
     {
@@ -353929,7 +354119,7 @@
       "position": "QB",
       "category": "passing",
       "statType": "COMPLETIONS",
-      "stat": "7",
+      "stat": "23",
       "jersey": 13
     },
     {
@@ -353939,7 +354129,7 @@
       "position": "QB",
       "category": "passing",
       "statType": "INT",
-      "stat": "0",
+      "stat": "1",
       "jersey": 13
     },
     {
@@ -353949,7 +354139,7 @@
       "position": "QB",
       "category": "passing",
       "statType": "PCT",
-      "stat": "0.875",
+      "stat": "0.639",
       "jersey": 13
     },
     {
@@ -353959,7 +354149,7 @@
       "position": "QB",
       "category": "passing",
       "statType": "TD",
-      "stat": "2",
+      "stat": "4",
       "jersey": 13
     },
     {
@@ -353969,7 +354159,7 @@
       "position": "QB",
       "category": "passing",
       "statType": "YDS",
-      "stat": "57",
+      "stat": "265",
       "jersey": 13
     },
     {
@@ -353979,7 +354169,7 @@
       "position": "QB",
       "category": "passing",
       "statType": "YPA",
-      "stat": "7.1",
+      "stat": "7.4",
       "jersey": 13
     },
     {
@@ -353989,7 +354179,7 @@
       "position": "QB",
       "category": "rushing",
       "statType": "CAR",
-      "stat": "5",
+      "stat": "16",
       "jersey": 13
     },
     {
@@ -354019,7 +354209,7 @@
       "position": "QB",
       "category": "rushing",
       "statType": "YDS",
-      "stat": "42",
+      "stat": "26",
       "jersey": 13
     },
     {
@@ -354029,7 +354219,7 @@
       "position": "QB",
       "category": "rushing",
       "statType": "YPC",
-      "stat": "8.4",
+      "stat": "1.6",
       "jersey": 13
     },
     {
@@ -357226,7 +357416,7 @@
       "playerId": "5146665",
       "player": "Evan Lawrence",
       "teamId": 21,
-      "position": "LB",
+      "position": "OL",
       "category": "defensive",
       "statType": "PD",
       "stat": "0",
@@ -357236,7 +357426,7 @@
       "playerId": "5146665",
       "player": "Evan Lawrence",
       "teamId": 21,
-      "position": "LB",
+      "position": "OL",
       "category": "defensive",
       "statType": "QB HUR",
       "stat": "0",
@@ -357246,7 +357436,7 @@
       "playerId": "5146665",
       "player": "Evan Lawrence",
       "teamId": 21,
-      "position": "LB",
+      "position": "OL",
       "category": "defensive",
       "statType": "SACKS",
       "stat": "0",
@@ -357256,7 +357446,7 @@
       "playerId": "5146665",
       "player": "Evan Lawrence",
       "teamId": 21,
-      "position": "LB",
+      "position": "OL",
       "category": "defensive",
       "statType": "SOLO",
       "stat": "1",
@@ -357266,7 +357456,7 @@
       "playerId": "5146665",
       "player": "Evan Lawrence",
       "teamId": 21,
-      "position": "LB",
+      "position": "OL",
       "category": "defensive",
       "statType": "TD",
       "stat": "0",
@@ -357276,7 +357466,7 @@
       "playerId": "5146665",
       "player": "Evan Lawrence",
       "teamId": 21,
-      "position": "LB",
+      "position": "OL",
       "category": "defensive",
       "statType": "TFL",
       "stat": "0",
@@ -357286,7 +357476,7 @@
       "playerId": "5146665",
       "player": "Evan Lawrence",
       "teamId": 21,
-      "position": "LB",
+      "position": "OL",
       "category": "defensive",
       "statType": "TOT",
       "stat": "1",
@@ -367343,6 +367533,76 @@
       "jersey": 6
     },
     {
+      "playerId": "5147055",
+      "player": "Carlos Mitchell Jr.",
+      "teamId": 2711,
+      "position": "CB",
+      "category": "defensive",
+      "statType": "PD",
+      "stat": "0",
+      "jersey": 37
+    },
+    {
+      "playerId": "5147055",
+      "player": "Carlos Mitchell Jr.",
+      "teamId": 2711,
+      "position": "CB",
+      "category": "defensive",
+      "statType": "QB HUR",
+      "stat": "0",
+      "jersey": 37
+    },
+    {
+      "playerId": "5147055",
+      "player": "Carlos Mitchell Jr.",
+      "teamId": 2711,
+      "position": "CB",
+      "category": "defensive",
+      "statType": "SACKS",
+      "stat": "0",
+      "jersey": 37
+    },
+    {
+      "playerId": "5147055",
+      "player": "Carlos Mitchell Jr.",
+      "teamId": 2711,
+      "position": "CB",
+      "category": "defensive",
+      "statType": "SOLO",
+      "stat": "1",
+      "jersey": 37
+    },
+    {
+      "playerId": "5147055",
+      "player": "Carlos Mitchell Jr.",
+      "teamId": 2711,
+      "position": "CB",
+      "category": "defensive",
+      "statType": "TD",
+      "stat": "0",
+      "jersey": 37
+    },
+    {
+      "playerId": "5147055",
+      "player": "Carlos Mitchell Jr.",
+      "teamId": 2711,
+      "position": "CB",
+      "category": "defensive",
+      "statType": "TFL",
+      "stat": "0",
+      "jersey": 37
+    },
+    {
+      "playerId": "5147055",
+      "player": "Carlos Mitchell Jr.",
+      "teamId": 2711,
+      "position": "CB",
+      "category": "defensive",
+      "statType": "TOT",
+      "stat": "1",
+      "jersey": 37
+    },
+    {
       "playerId": "5147071",
       "player": "Matthew Smith",
       "teamId": 77,
@@ -377186,7 +377446,7 @@
       "playerId": "5147871",
       "player": "Michael Leville Watkins",
       "teamId": 21,
-      "position": "LB",
+      "position": "OL",
       "category": "defensive",
       "statType": "PD",
       "stat": "0",
@@ -377196,7 +377456,7 @@
       "playerId": "5147871",
       "player": "Michael Leville Watkins",
       "teamId": 21,
-      "position": "LB",
+      "position": "OL",
       "category": "defensive",
       "statType": "QB HUR",
       "stat": "0",
@@ -377206,7 +377466,7 @@
       "playerId": "5147871",
       "player": "Michael Leville Watkins",
       "teamId": 21,
-      "position": "LB",
+      "position": "OL",
       "category": "defensive",
       "statType": "SACKS",
       "stat": "0",
@@ -377216,7 +377476,7 @@
       "playerId": "5147871",
       "player": "Michael Leville Watkins",
       "teamId": 21,
-      "position": "LB",
+      "position": "OL",
       "category": "defensive",
       "statType": "SOLO",
       "stat": "0",
@@ -377226,7 +377486,7 @@
       "playerId": "5147871",
       "player": "Michael Leville Watkins",
       "teamId": 21,
-      "position": "LB",
+      "position": "OL",
       "category": "defensive",
       "statType": "TD",
       "stat": "0",
@@ -377236,7 +377496,7 @@
       "playerId": "5147871",
       "player": "Michael Leville Watkins",
       "teamId": 21,
-      "position": "LB",
+      "position": "OL",
       "category": "defensive",
       "statType": "TFL",
       "stat": "0",
@@ -377246,7 +377506,7 @@
       "playerId": "5147871",
       "player": "Michael Leville Watkins",
       "teamId": 21,
-      "position": "LB",
+      "position": "OL",
       "category": "defensive",
       "statType": "TOT",
       "stat": "1",
@@ -382989,7 +383249,7 @@
       "position": "QB",
       "category": "passing",
       "statType": "ATT",
-      "stat": "349",
+      "stat": "372",
       "jersey": 8
     },
     {
@@ -382999,7 +383259,7 @@
       "position": "QB",
       "category": "passing",
       "statType": "COMPLETIONS",
-      "stat": "235",
+      "stat": "251",
       "jersey": 8
     },
     {
@@ -383019,7 +383279,7 @@
       "position": "QB",
       "category": "passing",
       "statType": "PCT",
-      "stat": "0.673",
+      "stat": "0.675",
       "jersey": 8
     },
     {
@@ -383029,7 +383289,7 @@
       "position": "QB",
       "category": "passing",
       "statType": "TD",
-      "stat": "26",
+      "stat": "27",
       "jersey": 8
     },
     {
@@ -383039,7 +383299,7 @@
       "position": "QB",
       "category": "passing",
       "statType": "YDS",
-      "stat": "3018",
+      "stat": "3208",
       "jersey": 8
     },
     {
@@ -383059,7 +383319,7 @@
       "position": "QB",
       "category": "rushing",
       "statType": "CAR",
-      "stat": "128",
+      "stat": "139",
       "jersey": 8
     },
     {
@@ -383079,7 +383339,7 @@
       "position": "QB",
       "category": "rushing",
       "statType": "TD",
-      "stat": "10",
+      "stat": "11",
       "jersey": 8
     },
     {
@@ -383089,7 +383349,7 @@
       "position": "QB",
       "category": "rushing",
       "statType": "YDS",
-      "stat": "755",
+      "stat": "837",
       "jersey": 8
     },
     {
@@ -383099,7 +383359,7 @@
       "position": "QB",
       "category": "rushing",
       "statType": "YPC",
-      "stat": "5.9",
+      "stat": "6.0",
       "jersey": 8
     },
     {
@@ -395869,7 +396129,7 @@
       "position": "P",
       "category": "punting",
       "statType": "NO",
-      "stat": "43",
+      "stat": "48",
       "jersey": 25
     },
     {
@@ -395889,7 +396149,7 @@
       "position": "P",
       "category": "punting",
       "statType": "YDS",
-      "stat": "1893",
+      "stat": "2109",
       "jersey": 25
     },
     {
@@ -395899,7 +396159,7 @@
       "position": "P",
       "category": "punting",
       "statType": "YPP",
-      "stat": "44.0",
+      "stat": "43.9",
       "jersey": 25
     },
     {
@@ -411259,7 +411519,7 @@
       "position": "WR",
       "category": "receiving",
       "statType": "REC",
-      "stat": "52",
+      "stat": "56",
       "jersey": 11
     },
     {
@@ -411279,7 +411539,7 @@
       "position": "WR",
       "category": "receiving",
       "statType": "YDS",
-      "stat": "714",
+      "stat": "762",
       "jersey": 11
     },
     {
@@ -411289,7 +411549,7 @@
       "position": "WR",
       "category": "receiving",
       "statType": "YPR",
-      "stat": "13.7",
+      "stat": "13.6",
       "jersey": 11
     },
     {
@@ -411299,7 +411559,7 @@
       "position": "WR",
       "category": "rushing",
       "statType": "CAR",
-      "stat": "2",
+      "stat": "3",
       "jersey": 11
     },
     {
@@ -411329,7 +411589,7 @@
       "position": "WR",
       "category": "rushing",
       "statType": "YDS",
-      "stat": "19",
+      "stat": "21",
       "jersey": 11
     },
     {
@@ -411339,7 +411599,7 @@
       "position": "WR",
       "category": "rushing",
       "statType": "YPC",
-      "stat": "9.5",
+      "stat": "7.0",
       "jersey": 11
     },
     {
@@ -414409,7 +414669,7 @@
       "position": "CB",
       "category": "defensive",
       "statType": "SOLO",
-      "stat": "9",
+      "stat": "14",
       "jersey": 13
     },
     {
@@ -414439,7 +414699,7 @@
       "position": "CB",
       "category": "defensive",
       "statType": "TOT",
-      "stat": "13",
+      "stat": "18",
       "jersey": 13
     },
     {
@@ -414469,7 +414729,7 @@
       "position": "CB",
       "category": "fumbles",
       "statType": "REC",
-      "stat": "0",
+      "stat": "1",
       "jersey": 13
     },
     {
@@ -423419,7 +423679,7 @@
       "position": "LB",
       "category": "defensive",
       "statType": "SOLO",
-      "stat": "19",
+      "stat": "21",
       "jersey": 15
     },
     {
@@ -423439,7 +423699,7 @@
       "position": "LB",
       "category": "defensive",
       "statType": "TFL",
-      "stat": "4",
+      "stat": "4.5",
       "jersey": 15
     },
     {
@@ -423449,7 +423709,7 @@
       "position": "LB",
       "category": "defensive",
       "statType": "TOT",
-      "stat": "43",
+      "stat": "49",
       "jersey": 15
     },
     {
@@ -426159,7 +426419,7 @@
       "position": "WR",
       "category": "receiving",
       "statType": "REC",
-      "stat": "22",
+      "stat": "28",
       "jersey": 8
     },
     {
@@ -426179,7 +426439,7 @@
       "position": "WR",
       "category": "receiving",
       "statType": "YDS",
-      "stat": "196",
+      "stat": "246",
       "jersey": 8
     },
     {
@@ -426189,7 +426449,7 @@
       "position": "WR",
       "category": "receiving",
       "statType": "YPR",
-      "stat": "8.9",
+      "stat": "8.8",
       "jersey": 8
     },
     {
@@ -431269,7 +431529,7 @@
       "position": "DL",
       "category": "defensive",
       "statType": "TFL",
-      "stat": "1.0",
+      "stat": "1.5",
       "jersey": 90
     },
     {
@@ -431279,7 +431539,7 @@
       "position": "DL",
       "category": "defensive",
       "statType": "TOT",
-      "stat": "21",
+      "stat": "23",
       "jersey": 90
     },
     {
@@ -433289,7 +433549,7 @@
       "position": "WR",
       "category": "receiving",
       "statType": "LONG",
-      "stat": "10",
+      "stat": "17",
       "jersey": 14
     },
     {
@@ -433299,7 +433559,7 @@
       "position": "WR",
       "category": "receiving",
       "statType": "REC",
-      "stat": "5",
+      "stat": "6",
       "jersey": 14
     },
     {
@@ -433319,7 +433579,7 @@
       "position": "WR",
       "category": "receiving",
       "statType": "YDS",
-      "stat": "34",
+      "stat": "51",
       "jersey": 14
     },
     {
@@ -433329,7 +433589,7 @@
       "position": "WR",
       "category": "receiving",
       "statType": "YPR",
-      "stat": "6.8",
+      "stat": "8.5",
       "jersey": 14
     },
     {
@@ -435189,7 +435449,7 @@
       "position": "DB",
       "category": "defensive",
       "statType": "SOLO",
-      "stat": "13",
+      "stat": "14",
       "jersey": 20
     },
     {
@@ -435219,7 +435479,7 @@
       "position": "DB",
       "category": "defensive",
       "statType": "TOT",
-      "stat": "27",
+      "stat": "28",
       "jersey": 20
     },
     {
@@ -438949,7 +439209,7 @@
       "position": "CB",
       "category": "defensive",
       "statType": "TOT",
-      "stat": "3",
+      "stat": "4",
       "jersey": 20
     },
     {
@@ -439009,7 +439269,7 @@
       "position": "TE",
       "category": "receiving",
       "statType": "LONG",
-      "stat": "47",
+      "stat": "67",
       "jersey": 88
     },
     {
@@ -439019,7 +439279,7 @@
       "position": "TE",
       "category": "receiving",
       "statType": "REC",
-      "stat": "20",
+      "stat": "24",
       "jersey": 88
     },
     {
@@ -439029,7 +439289,7 @@
       "position": "TE",
       "category": "receiving",
       "statType": "TD",
-      "stat": "3",
+      "stat": "4",
       "jersey": 88
     },
     {
@@ -439039,7 +439299,7 @@
       "position": "TE",
       "category": "receiving",
       "statType": "YDS",
-      "stat": "232",
+      "stat": "322",
       "jersey": 88
     },
     {
@@ -439049,7 +439309,7 @@
       "position": "TE",
       "category": "receiving",
       "statType": "YPR",
-      "stat": "11.6",
+      "stat": "13.4",
       "jersey": 88
     },
     {
@@ -455419,7 +455679,7 @@
       "position": "DB",
       "category": "defensive",
       "statType": "TOT",
-      "stat": "44",
+      "stat": "45",
       "jersey": 2
     },
     {
@@ -481739,7 +481999,7 @@
       "position": "LB",
       "category": "defensive",
       "statType": "SOLO",
-      "stat": "0",
+      "stat": "1",
       "jersey": 36
     },
     {
@@ -481769,7 +482029,7 @@
       "position": "LB",
       "category": "defensive",
       "statType": "TOT",
-      "stat": "2",
+      "stat": "4",
       "jersey": 36
     },
     {
@@ -504289,7 +504549,7 @@
       "position": "DB",
       "category": "defensive",
       "statType": "SOLO",
-      "stat": "2",
+      "stat": "3",
       "jersey": 22
     },
     {
@@ -504319,7 +504579,7 @@
       "position": "DB",
       "category": "defensive",
       "statType": "TOT",
-      "stat": "5",
+      "stat": "6",
       "jersey": 22
     },
     {
@@ -525139,7 +525399,7 @@
       "position": "QB",
       "category": "passing",
       "statType": "ATT",
-      "stat": "9",
+      "stat": "10",
       "jersey": 17
     },
     {
@@ -525149,7 +525409,7 @@
       "position": "QB",
       "category": "passing",
       "statType": "COMPLETIONS",
-      "stat": "8",
+      "stat": "9",
       "jersey": 17
     },
     {
@@ -525169,7 +525429,7 @@
       "position": "QB",
       "category": "passing",
       "statType": "PCT",
-      "stat": "0.889",
+      "stat": "0.900",
       "jersey": 17
     },
     {
@@ -525189,7 +525449,7 @@
       "position": "QB",
       "category": "passing",
       "statType": "YDS",
-      "stat": "114",
+      "stat": "131",
       "jersey": 17
     },
     {
@@ -525199,7 +525459,7 @@
       "position": "QB",
       "category": "passing",
       "statType": "YPA",
-      "stat": "12.7",
+      "stat": "13.1",
       "jersey": 17
     },
     {
@@ -525209,7 +525469,7 @@
       "position": "QB",
       "category": "rushing",
       "statType": "CAR",
-      "stat": "6",
+      "stat": "7",
       "jersey": 17
     },
     {
@@ -525239,7 +525499,7 @@
       "position": "QB",
       "category": "rushing",
       "statType": "YDS",
-      "stat": "6",
+      "stat": "12",
       "jersey": 17
     },
     {
@@ -525249,7 +525509,7 @@
       "position": "QB",
       "category": "rushing",
       "statType": "YPC",
-      "stat": "1.0",
+      "stat": "1.7",
       "jersey": 17
     },
     {
@@ -567029,7 +567289,7 @@
       "position": "RB",
       "category": "rushing",
       "statType": "CAR",
-      "stat": "112",
+      "stat": "115",
       "jersey": 6
     },
     {
@@ -567049,7 +567309,7 @@
       "position": "RB",
       "category": "rushing",
       "statType": "TD",
-      "stat": "12",
+      "stat": "14",
       "jersey": 6
     },
     {
@@ -567059,7 +567319,7 @@
       "position": "RB",
       "category": "rushing",
       "statType": "YDS",
-      "stat": "479",
+      "stat": "491",
       "jersey": 6
     },
     {
@@ -574189,7 +574449,7 @@
       "position": "TE",
       "category": "receiving",
       "statType": "REC",
-      "stat": "4",
+      "stat": "6",
       "jersey": 9
     },
     {
@@ -574199,7 +574459,7 @@
       "position": "TE",
       "category": "receiving",
       "statType": "TD",
-      "stat": "0",
+      "stat": "1",
       "jersey": 9
     },
     {
@@ -574209,7 +574469,7 @@
       "position": "TE",
       "category": "receiving",
       "statType": "YDS",
-      "stat": "35",
+      "stat": "36",
       "jersey": 9
     },
     {
@@ -574219,7 +574479,7 @@
       "position": "TE",
       "category": "receiving",
       "statType": "YPR",
-      "stat": "8.8",
+      "stat": "6.0",
       "jersey": 9
     },
     {
@@ -585019,7 +585279,7 @@
       "position": "DT",
       "category": "defensive",
       "statType": "SOLO",
-      "stat": "16",
+      "stat": "18",
       "jersey": 94
     },
     {
@@ -585049,7 +585309,7 @@
       "position": "DT",
       "category": "defensive",
       "statType": "TOT",
-      "stat": "39",
+      "stat": "42",
       "jersey": 94
     },
     {
@@ -587919,7 +588179,7 @@
       "position": "DT",
       "category": "defensive",
       "statType": "SOLO",
-      "stat": "9",
+      "stat": "10",
       "jersey": 41
     },
     {
@@ -587949,7 +588209,7 @@
       "position": "DT",
       "category": "defensive",
       "statType": "TOT",
-      "stat": "25",
+      "stat": "27",
       "jersey": 41
     },
     {
@@ -600579,7 +600839,7 @@
       "position": "LB",
       "category": "defensive",
       "statType": "SOLO",
-      "stat": "2",
+      "stat": "4",
       "jersey": 45
     },
     {
@@ -600609,7 +600869,7 @@
       "position": "LB",
       "category": "defensive",
       "statType": "TOT",
-      "stat": "5",
+      "stat": "8",
       "jersey": 45
     },
     {
@@ -609989,7 +610249,7 @@
       "position": "DL",
       "category": "defensive",
       "statType": "PD",
-      "stat": "0",
+      "stat": "1",
       "jersey": null
     },
     {
@@ -610009,7 +610269,7 @@
       "position": "DL",
       "category": "defensive",
       "statType": "SACKS",
-      "stat": "4.0",
+      "stat": "6.0",
       "jersey": null
     },
     {
@@ -610019,7 +610279,7 @@
       "position": "DL",
       "category": "defensive",
       "statType": "SOLO",
-      "stat": "12",
+      "stat": "15",
       "jersey": null
     },
     {
@@ -610039,7 +610299,7 @@
       "position": "DL",
       "category": "defensive",
       "statType": "TFL",
-      "stat": "7.0",
+      "stat": "10.0",
       "jersey": null
     },
     {
@@ -610049,7 +610309,7 @@
       "position": "DL",
       "category": "defensive",
       "statType": "TOT",
-      "stat": "40",
+      "stat": "44",
       "jersey": null
     },
     {
@@ -610089,7 +610349,7 @@
       "position": "DB",
       "category": "defensive",
       "statType": "SOLO",
-      "stat": "13",
+      "stat": "17",
       "jersey": 7
     },
     {
@@ -610119,7 +610379,7 @@
       "position": "DB",
       "category": "defensive",
       "statType": "TOT",
-      "stat": "35",
+      "stat": "40",
       "jersey": 7
     },
     {
@@ -610139,7 +610399,7 @@
       "position": "DB",
       "category": "interceptions",
       "statType": "INT",
-      "stat": "1",
+      "stat": "2",
       "jersey": 7
     },
     {
@@ -617439,7 +617699,7 @@
       "position": "DL",
       "category": "defensive",
       "statType": "QB HUR",
-      "stat": "0",
+      "stat": "1",
       "jersey": 33
     },
     {
@@ -657569,7 +657829,7 @@
       "position": "WR",
       "category": "receiving",
       "statType": "REC",
-      "stat": "12",
+      "stat": "16",
       "jersey": 13
     },
     {
@@ -657589,7 +657849,7 @@
       "position": "WR",
       "category": "receiving",
       "statType": "YDS",
-      "stat": "168",
+      "stat": "229",
       "jersey": 13
     },
     {
@@ -657599,7 +657859,7 @@
       "position": "WR",
       "category": "receiving",
       "statType": "YPR",
-      "stat": "14.0",
+      "stat": "14.3",
       "jersey": 13
     },
     {
@@ -666609,7 +666869,7 @@
       "position": "LB",
       "category": "defensive",
       "statType": "SACKS",
-      "stat": "2.5",
+      "stat": "3.5",
       "jersey": 11
     },
     {
@@ -666619,7 +666879,7 @@
       "position": "LB",
       "category": "defensive",
       "statType": "SOLO",
-      "stat": "13",
+      "stat": "14",
       "jersey": 11
     },
     {
@@ -666639,7 +666899,7 @@
       "position": "LB",
       "category": "defensive",
       "statType": "TFL",
-      "stat": "4.5",
+      "stat": "5.5",
       "jersey": 11
     },
     {
@@ -666649,7 +666909,7 @@
       "position": "LB",
       "category": "defensive",
       "statType": "TOT",
-      "stat": "22",
+      "stat": "24",
       "jersey": 11
     },
     {
@@ -669963,6 +670223,126 @@
       "jersey": 32
     },
     {
+      "playerId": "5257811",
+      "player": "Jaxson Dosh",
+      "teamId": 2711,
+      "position": "QB",
+      "category": "passing",
+      "statType": "ATT",
+      "stat": "3",
+      "jersey": 16
+    },
+    {
+      "playerId": "5257811",
+      "player": "Jaxson Dosh",
+      "teamId": 2711,
+      "position": "QB",
+      "category": "passing",
+      "statType": "COMPLETIONS",
+      "stat": "1",
+      "jersey": 16
+    },
+    {
+      "playerId": "5257811",
+      "player": "Jaxson Dosh",
+      "teamId": 2711,
+      "position": "QB",
+      "category": "passing",
+      "statType": "INT",
+      "stat": "0",
+      "jersey": 16
+    },
+    {
+      "playerId": "5257811",
+      "player": "Jaxson Dosh",
+      "teamId": 2711,
+      "position": "QB",
+      "category": "passing",
+      "statType": "PCT",
+      "stat": "0.333",
+      "jersey": 16
+    },
+    {
+      "playerId": "5257811",
+      "player": "Jaxson Dosh",
+      "teamId": 2711,
+      "position": "QB",
+      "category": "passing",
+      "statType": "TD",
+      "stat": "0",
+      "jersey": 16
+    },
+    {
+      "playerId": "5257811",
+      "player": "Jaxson Dosh",
+      "teamId": 2711,
+      "position": "QB",
+      "category": "passing",
+      "statType": "YDS",
+      "stat": "5",
+      "jersey": 16
+    },
+    {
+      "playerId": "5257811",
+      "player": "Jaxson Dosh",
+      "teamId": 2711,
+      "position": "QB",
+      "category": "passing",
+      "statType": "YPA",
+      "stat": "1.7",
+      "jersey": 16
+    },
+    {
+      "playerId": "5257811",
+      "player": "Jaxson Dosh",
+      "teamId": 2711,
+      "position": "QB",
+      "category": "rushing",
+      "statType": "CAR",
+      "stat": "1",
+      "jersey": 16
+    },
+    {
+      "playerId": "5257811",
+      "player": "Jaxson Dosh",
+      "teamId": 2711,
+      "position": "QB",
+      "category": "rushing",
+      "statType": "LONG",
+      "stat": "5",
+      "jersey": 16
+    },
+    {
+      "playerId": "5257811",
+      "player": "Jaxson Dosh",
+      "teamId": 2711,
+      "position": "QB",
+      "category": "rushing",
+      "statType": "TD",
+      "stat": "0",
+      "jersey": 16
+    },
+    {
+      "playerId": "5257811",
+      "player": "Jaxson Dosh",
+      "teamId": 2711,
+      "position": "QB",
+      "category": "rushing",
+      "statType": "YDS",
+      "stat": "5",
+      "jersey": 16
+    },
+    {
+      "playerId": "5257811",
+      "player": "Jaxson Dosh",
+      "teamId": 2711,
+      "position": "QB",
+      "category": "rushing",
+      "statType": "YPC",
+      "stat": "5.0",
+      "jersey": 16
+    },
+    {
       "playerId": "5257815",
       "player": "Dillon Curtis",
       "teamId": 254,
@@ -671829,7 +672209,7 @@
       "position": "DB",
       "category": "defensive",
       "statType": "SOLO",
-      "stat": "2",
+      "stat": "3",
       "jersey": 29
     },
     {
@@ -671859,7 +672239,7 @@
       "position": "DB",
       "category": "defensive",
       "statType": "TOT",
-      "stat": "5",
+      "stat": "6",
       "jersey": 29
     },
     {
@@ -675249,7 +675629,7 @@
       "position": "RB",
       "category": "rushing",
       "statType": "CAR",
-      "stat": "8",
+      "stat": "10",
       "jersey": 21
     },
     {
@@ -675279,7 +675659,7 @@
       "position": "RB",
       "category": "rushing",
       "statType": "YDS",
-      "stat": "32",
+      "stat": "34",
       "jersey": 21
     },
     {
@@ -675289,7 +675669,7 @@
       "position": "RB",
       "category": "rushing",
       "statType": "YPC",
-      "stat": "4.0",
+      "stat": "3.4",
       "jersey": 21
     },
     {
@@ -695707,9 +696087,59 @@
       "player": "Donovan Triplett",
       "teamId": 2711,
       "position": "RB",
+      "category": "kickReturns",
+      "statType": "AVG",
+      "stat": "46.5",
+      "jersey": 22
+    },
+    {
+      "playerId": "5276960",
+      "player": "Donovan Triplett",
+      "teamId": 2711,
+      "position": "RB",
+      "category": "kickReturns",
+      "statType": "LONG",
+      "stat": "80",
+      "jersey": 22
+    },
+    {
+      "playerId": "5276960",
+      "player": "Donovan Triplett",
+      "teamId": 2711,
+      "position": "RB",
+      "category": "kickReturns",
+      "statType": "NO",
+      "stat": "2",
+      "jersey": 22
+    },
+    {
+      "playerId": "5276960",
+      "player": "Donovan Triplett",
+      "teamId": 2711,
+      "position": "RB",
+      "category": "kickReturns",
+      "statType": "TD",
+      "stat": "0",
+      "jersey": 22
+    },
+    {
+      "playerId": "5276960",
+      "player": "Donovan Triplett",
+      "teamId": 2711,
+      "position": "RB",
+      "category": "kickReturns",
+      "statType": "YDS",
+      "stat": "93",
+      "jersey": 22
+    },
+    {
+      "playerId": "5276960",
+      "player": "Donovan Triplett",
+      "teamId": 2711,
+      "position": "RB",
       "category": "rushing",
       "statType": "CAR",
-      "stat": "8",
+      "stat": "16",
       "jersey": 22
     },
     {
@@ -695739,7 +696169,7 @@
       "position": "RB",
       "category": "rushing",
       "statType": "YDS",
-      "stat": "72",
+      "stat": "93",
       "jersey": 22
     },
     {
@@ -695749,7 +696179,7 @@
       "position": "RB",
       "category": "rushing",
       "statType": "YPC",
-      "stat": "9.0",
+      "stat": "5.8",
       "jersey": 22
     },
     {
@@ -718243,6 +718673,76 @@
       "jersey": 20
     },
     {
+      "playerId": "5291817",
+      "player": "Camari Patterson",
+      "teamId": 2711,
+      "position": "S",
+      "category": "defensive",
+      "statType": "PD",
+      "stat": "0",
+      "jersey": 24
+    },
+    {
+      "playerId": "5291817",
+      "player": "Camari Patterson",
+      "teamId": 2711,
+      "position": "S",
+      "category": "defensive",
+      "statType": "QB HUR",
+      "stat": "0",
+      "jersey": 24
+    },
+    {
+      "playerId": "5291817",
+      "player": "Camari Patterson",
+      "teamId": 2711,
+      "position": "S",
+      "category": "defensive",
+      "statType": "SACKS",
+      "stat": "0",
+      "jersey": 24
+    },
+    {
+      "playerId": "5291817",
+      "player": "Camari Patterson",
+      "teamId": 2711,
+      "position": "S",
+      "category": "defensive",
+      "statType": "SOLO",
+      "stat": "0",
+      "jersey": 24
+    },
+    {
+      "playerId": "5291817",
+      "player": "Camari Patterson",
+      "teamId": 2711,
+      "position": "S",
+      "category": "defensive",
+      "statType": "TD",
+      "stat": "0",
+      "jersey": 24
+    },
+    {
+      "playerId": "5291817",
+      "player": "Camari Patterson",
+      "teamId": 2711,
+      "position": "S",
+      "category": "defensive",
+      "statType": "TFL",
+      "stat": "0",
+      "jersey": 24
+    },
+    {
+      "playerId": "5291817",
+      "player": "Camari Patterson",
+      "teamId": 2711,
+      "position": "S",
+      "category": "defensive",
+      "statType": "TOT",
+      "stat": "1",
+      "jersey": 24
+    },
+    {
       "playerId": "5291821",
       "player": "Gavin Strange",
       "teamId": 150,
@@ -722909,7 +723409,7 @@
       "position": "PK",
       "category": "defensive",
       "statType": "SOLO",
-      "stat": "0",
+      "stat": "1",
       "jersey": 33
     },
     {
@@ -722939,7 +723439,7 @@
       "position": "PK",
       "category": "defensive",
       "statType": "TOT",
-      "stat": "1",
+      "stat": "2",
       "jersey": 33
     },
     {
@@ -745529,7 +746029,7 @@
       "position": "DB",
       "category": "defensive",
       "statType": "PD",
-      "stat": "6",
+      "stat": "7",
       "jersey": 3
     },
     {
@@ -745679,7 +746179,7 @@
       "position": "PK",
       "category": "kicking",
       "statType": "PTS",
-      "stat": "86",
+      "stat": "94",
       "jersey": 38
     },
     {
@@ -745689,7 +746189,7 @@
       "position": "PK",
       "category": "kicking",
       "statType": "XPA",
-      "stat": "57",
+      "stat": "65",
       "jersey": 38
     },
     {
@@ -745699,7 +746199,7 @@
       "position": "PK",
       "category": "kicking",
       "statType": "XPM",
-      "stat": "56",
+      "stat": "64",
       "jersey": 38
     },
     {
@@ -752503,6 +753003,156 @@
       "jersey": 10
     },
     {
+      "playerId": "5296164",
+      "player": "Chase Dawkins",
+      "teamId": 2711,
+      "position": "RB",
+      "category": "kickReturns",
+      "statType": "AVG",
+      "stat": "17.0",
+      "jersey": 21
+    },
+    {
+      "playerId": "5296164",
+      "player": "Chase Dawkins",
+      "teamId": 2711,
+      "position": "RB",
+      "category": "kickReturns",
+      "statType": "LONG",
+      "stat": "17",
+      "jersey": 21
+    },
+    {
+      "playerId": "5296164",
+      "player": "Chase Dawkins",
+      "teamId": 2711,
+      "position": "RB",
+      "category": "kickReturns",
+      "statType": "NO",
+      "stat": "1",
+      "jersey": 21
+    },
+    {
+      "playerId": "5296164",
+      "player": "Chase Dawkins",
+      "teamId": 2711,
+      "position": "RB",
+      "category": "kickReturns",
+      "statType": "TD",
+      "stat": "0",
+      "jersey": 21
+    },
+    {
+      "playerId": "5296164",
+      "player": "Chase Dawkins",
+      "teamId": 2711,
+      "position": "RB",
+      "category": "kickReturns",
+      "statType": "YDS",
+      "stat": "17",
+      "jersey": 21
+    },
+    {
+      "playerId": "5296164",
+      "player": "Chase Dawkins",
+      "teamId": 2711,
+      "position": "RB",
+      "category": "receiving",
+      "statType": "LONG",
+      "stat": "5",
+      "jersey": 21
+    },
+    {
+      "playerId": "5296164",
+      "player": "Chase Dawkins",
+      "teamId": 2711,
+      "position": "RB",
+      "category": "receiving",
+      "statType": "REC",
+      "stat": "1",
+      "jersey": 21
+    },
+    {
+      "playerId": "5296164",
+      "player": "Chase Dawkins",
+      "teamId": 2711,
+      "position": "RB",
+      "category": "receiving",
+      "statType": "TD",
+      "stat": "0",
+      "jersey": 21
+    },
+    {
+      "playerId": "5296164",
+      "player": "Chase Dawkins",
+      "teamId": 2711,
+      "position": "RB",
+      "category": "receiving",
+      "statType": "YDS",
+      "stat": "5",
+      "jersey": 21
+    },
+    {
+      "playerId": "5296164",
+      "player": "Chase Dawkins",
+      "teamId": 2711,
+      "position": "RB",
+      "category": "receiving",
+      "statType": "YPR",
+      "stat": "5.0",
+      "jersey": 21
+    },
+    {
+      "playerId": "5296164",
+      "player": "Chase Dawkins",
+      "teamId": 2711,
+      "position": "RB",
+      "category": "rushing",
+      "statType": "CAR",
+      "stat": "3",
+      "jersey": 21
+    },
+    {
+      "playerId": "5296164",
+      "player": "Chase Dawkins",
+      "teamId": 2711,
+      "position": "RB",
+      "category": "rushing",
+      "statType": "LONG",
+      "stat": "6",
+      "jersey": 21
+    },
+    {
+      "playerId": "5296164",
+      "player": "Chase Dawkins",
+      "teamId": 2711,
+      "position": "RB",
+      "category": "rushing",
+      "statType": "TD",
+      "stat": "0",
+      "jersey": 21
+    },
+    {
+      "playerId": "5296164",
+      "player": "Chase Dawkins",
+      "teamId": 2711,
+      "position": "RB",
+      "category": "rushing",
+      "statType": "YDS",
+      "stat": "9",
+      "jersey": 21
+    },
+    {
+      "playerId": "5296164",
+      "player": "Chase Dawkins",
+      "teamId": 2711,
+      "position": "RB",
+      "category": "rushing",
+      "statType": "YPC",
+      "stat": "3.0",
+      "jersey": 21
+    },
+    {
       "playerId": "5296165",
       "player": "Amarian Louis",
       "teamId": 2711,
@@ -752539,7 +753189,7 @@
       "position": "S",
       "category": "defensive",
       "statType": "SOLO",
-      "stat": "10",
+      "stat": "12",
       "jersey": 22
     },
     {
@@ -752569,7 +753219,7 @@
       "position": "S",
       "category": "defensive",
       "statType": "TOT",
-      "stat": "22",
+      "stat": "24",
       "jersey": 22
     },
     {
@@ -752849,7 +753499,7 @@
       "position": "LB",
       "category": "defensive",
       "statType": "SOLO",
-      "stat": "12",
+      "stat": "15",
       "jersey": 42
     },
     {
@@ -752869,7 +753519,7 @@
       "position": "LB",
       "category": "defensive",
       "statType": "TFL",
-      "stat": "0",
+      "stat": "0.5",
       "jersey": 42
     },
     {
@@ -752879,7 +753529,7 @@
       "position": "LB",
       "category": "defensive",
       "statType": "TOT",
-      "stat": "18",
+      "stat": "23",
       "jersey": 42
     },
     {
@@ -752929,7 +753579,7 @@
       "position": "WR",
       "category": "kickReturns",
       "statType": "AVG",
-      "stat": "9.0",
+      "stat": "10.4",
       "jersey": 3
     },
     {
@@ -752939,7 +753589,7 @@
       "position": "WR",
       "category": "kickReturns",
       "statType": "LONG",
-      "stat": "11",
+      "stat": "14",
       "jersey": 3
     },
     {
@@ -752949,7 +753599,7 @@
       "position": "WR",
       "category": "kickReturns",
       "statType": "NO",
-      "stat": "3",
+      "stat": "5",
       "jersey": 3
     },
     {
@@ -752969,7 +753619,7 @@
       "position": "WR",
       "category": "kickReturns",
       "statType": "YDS",
-      "stat": "27",
+      "stat": "52",
       "jersey": 3
     },
     {
@@ -752989,7 +753639,7 @@
       "position": "WR",
       "category": "receiving",
       "statType": "REC",
-      "stat": "5",
+      "stat": "6",
       "jersey": 3
     },
     {
@@ -753009,7 +753659,7 @@
       "position": "WR",
       "category": "receiving",
       "statType": "YDS",
-      "stat": "48",
+      "stat": "53",
       "jersey": 3
     },
     {
@@ -753019,7 +753669,7 @@
       "position": "WR",
       "category": "receiving",
       "statType": "YPR",
-      "stat": "9.6",
+      "stat": "8.8",
       "jersey": 3
     },
     {
@@ -770799,7 +771449,7 @@
       "position": "CB",
       "category": "defensive",
       "statType": "SOLO",
-      "stat": "13",
+      "stat": "15",
       "jersey": 17
     },
     {
@@ -770829,7 +771479,7 @@
       "position": "CB",
       "category": "defensive",
       "statType": "TOT",
-      "stat": "17",
+      "stat": "19",
       "jersey": 17
     },
     {
@@ -777703,6 +778353,56 @@
       "jersey": 91
     },
     {
+      "playerId": "5302873",
+      "player": "Elijah Lucas",
+      "teamId": 2711,
+      "position": "WR",
+      "category": "kickReturns",
+      "statType": "AVG",
+      "stat": "19.0",
+      "jersey": 17
+    },
+    {
+      "playerId": "5302873",
+      "player": "Elijah Lucas",
+      "teamId": 2711,
+      "position": "WR",
+      "category": "kickReturns",
+      "statType": "LONG",
+      "stat": "19",
+      "jersey": 17
+    },
+    {
+      "playerId": "5302873",
+      "player": "Elijah Lucas",
+      "teamId": 2711,
+      "position": "WR",
+      "category": "kickReturns",
+      "statType": "NO",
+      "stat": "1",
+      "jersey": 17
+    },
+    {
+      "playerId": "5302873",
+      "player": "Elijah Lucas",
+      "teamId": 2711,
+      "position": "WR",
+      "category": "kickReturns",
+      "statType": "TD",
+      "stat": "0",
+      "jersey": 17
+    },
+    {
+      "playerId": "5302873",
+      "player": "Elijah Lucas",
+      "teamId": 2711,
+      "position": "WR",
+      "category": "kickReturns",
+      "statType": "YDS",
+      "stat": "19",
+      "jersey": 17
+    },
+    {
       "playerId": "5302880",
       "player": "Jahren Altura",
       "teamId": 62,
@@ -778769,7 +779469,7 @@
       "position": "WR",
       "category": "defensive",
       "statType": "SOLO",
-      "stat": "0",
+      "stat": "1",
       "jersey": 20
     },
     {
@@ -778799,7 +779499,7 @@
       "position": "WR",
       "category": "defensive",
       "statType": "TOT",
-      "stat": "0",
+      "stat": "1",
       "jersey": 20
     },
     {
@@ -778889,7 +779589,7 @@
       "position": "WR",
       "category": "puntReturns",
       "statType": "AVG",
-      "stat": "22.7",
+      "stat": "22.4",
       "jersey": 20
     },
     {
@@ -778909,7 +779609,7 @@
       "position": "WR",
       "category": "puntReturns",
       "statType": "NO",
-      "stat": "6",
+      "stat": "7",
       "jersey": 20
     },
     {
@@ -778929,7 +779629,7 @@
       "position": "WR",
       "category": "puntReturns",
       "statType": "YDS",
-      "stat": "136",
+      "stat": "157",
       "jersey": 20
     },
     {
@@ -778989,7 +779689,7 @@
       "position": "LB",
       "category": "defensive",
       "statType": "PD",
-      "stat": "0",
+      "stat": "1",
       "jersey": 23
     },
     {
@@ -779049,7 +779749,7 @@
       "position": "LB",
       "category": "defensive",
       "statType": "TOT",
-      "stat": "19",
+      "stat": "20",
       "jersey": 23
     },
     {
@@ -807329,7 +808029,7 @@
       "position": "DB",
       "category": "defensive",
       "statType": "SOLO",
-      "stat": "0",
+      "stat": "1",
       "jersey": 27
     },
     {
@@ -807359,7 +808059,7 @@
       "position": "DB",
       "category": "defensive",
       "statType": "TOT",
-      "stat": "4",
+      "stat": "5",
       "jersey": 27
     },
     {
@@ -807539,7 +808239,7 @@
       "position": "P",
       "category": "punting",
       "statType": "In 20",
-      "stat": "7",
+      "stat": "10",
       "jersey": 92
     },
     {
@@ -807549,7 +808249,7 @@
       "position": "P",
       "category": "punting",
       "statType": "LONG",
-      "stat": "53",
+      "stat": "59",
       "jersey": 92
     },
     {
@@ -807559,7 +808259,7 @@
       "position": "P",
       "category": "punting",
       "statType": "NO",
-      "stat": "31",
+      "stat": "35",
       "jersey": 92
     },
     {
@@ -807579,7 +808279,7 @@
       "position": "P",
       "category": "punting",
       "statType": "YDS",
-      "stat": "1161",
+      "stat": "1347",
       "jersey": 92
     },
     {
@@ -807589,7 +808289,7 @@
       "position": "P",
       "category": "punting",
       "statType": "YPP",
-      "stat": "37.5",
+      "stat": "38.5",
       "jersey": 92
     },
     {
@@ -825649,7 +826349,7 @@
       "position": "DE",
       "category": "defensive",
       "statType": "SOLO",
-      "stat": "5",
+      "stat": "9",
       "jersey": 15
     },
     {
@@ -825679,7 +826379,7 @@
       "position": "DE",
       "category": "defensive",
       "statType": "TOT",
-      "stat": "15",
+      "stat": "20",
       "jersey": 15
     },
     {
@@ -825719,7 +826419,7 @@
       "position": "PK",
       "category": "kicking",
       "statType": "FGA",
-      "stat": "15",
+      "stat": "17",
       "jersey": 32
     },
     {
@@ -825729,7 +826429,7 @@
       "position": "PK",
       "category": "kicking",
       "statType": "FGM",
-      "stat": "14",
+      "stat": "15",
       "jersey": 32
     },
     {
@@ -825749,7 +826449,7 @@
       "position": "PK",
       "category": "kicking",
       "statType": "PCT",
-      "stat": "0.933",
+      "stat": "0.882",
       "jersey": 32
     },
     {
@@ -825759,7 +826459,7 @@
       "position": "PK",
       "category": "kicking",
       "statType": "PTS",
-      "stat": "81",
+      "stat": "86",
       "jersey": 32
     },
     {
@@ -825769,7 +826469,7 @@
       "position": "PK",
       "category": "kicking",
       "statType": "XPA",
-      "stat": "39",
+      "stat": "41",
       "jersey": 32
     },
     {
@@ -825779,7 +826479,7 @@
       "position": "PK",
       "category": "kicking",
       "statType": "XPM",
-      "stat": "39",
+      "stat": "41",
       "jersey": 32
     },
     {

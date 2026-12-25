@@ -111,7 +111,7 @@
       "completed": false,
       "homePoints": null,
       "awayPoints": null,
-      "notes": "College Football Playoff Quarterfinal at the Rose Bowl Presented by Prudential"
+      "notes": "College Football Playoff Quarterfinal at the Rose Bowl Game Pres. by Prudential"
     },
     {
       "id": 401874342,
@@ -364,9 +364,9 @@
       "conferenceGame": false,
       "neutralSite": true,
       "venueId": 3971,
-      "completed": false,
-      "homePoints": null,
-      "awayPoints": null,
+      "completed": true,
+      "homePoints": 26,
+      "awayPoints": 34,
       "notes": "Isleta New Mexico Bowl"
     },
     {
@@ -380,9 +380,9 @@
       "conferenceGame": false,
       "neutralSite": true,
       "venueId": 7220,
-      "completed": false,
-      "homePoints": null,
-      "awayPoints": null,
+      "completed": true,
+      "homePoints": 47,
+      "awayPoints": 25,
       "notes": "Sheraton Hawaiʻi Bowl"
     },
     {

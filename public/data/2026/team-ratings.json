@@ -4,7 +4,7 @@
   "ratings": [
     {
       "teamId": 61,
-      "spRating": 36,
+      "spRating": 36.1,
       "spRanking": 1,
       "spOffense": {
         "rating": 42.3,
@@ -26,8 +26,31 @@
       "atsPushes": 0
     },
     {
+      "teamId": 87,
+      "spRating": 25.5,
+      "spRanking": 2,
+      "spOffense": {
+        "rating": 39.1,
+        "ranking": 6,
+        "success": null,
+        "explosiveness": null
+      },
+      "spDefense": {
+        "rating": 15,
+        "ranking": 12,
+        "success": null,
+        "explosiveness": null
+      },
+      "fpi": 28,
+      "fpiRanking": 2,
+      "elo": 2110,
+      "atsWins": 7,
+      "atsLosses": 4,
+      "atsPushes": 1
+    },
+    {
       "teamId": 154,
-      "spRating": 25.4,
+      "spRating": 25.5,
       "spRanking": 2,
       "spOffense": {
         "rating": 40.4,
@@ -36,7 +59,7 @@
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 16.4,
+        "rating": 16.3,
         "ranking": 17,
         "success": null,
         "explosiveness": null
@@ -49,40 +72,17 @@
       "atsPushes": 0
     },
     {
-      "teamId": 87,
-      "spRating": 25.4,
-      "spRanking": 2,
-      "spOffense": {
-        "rating": 39,
-        "ranking": 6,
-        "success": null,
-        "explosiveness": null
-      },
-      "spDefense": {
-        "rating": 15.1,
-        "ranking": 13,
-        "success": null,
-        "explosiveness": null
-      },
-      "fpi": 28,
-      "fpiRanking": 2,
-      "elo": 2110,
-      "atsWins": 7,
-      "atsLosses": 4,
-      "atsPushes": 1
-    },
-    {
       "teamId": 194,
       "spRating": 25.1,
       "spRanking": 4,
       "spOffense": {
-        "rating": 38.7,
-        "ranking": 10,
+        "rating": 38.8,
+        "ranking": 8,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 13.8,
+        "rating": 13.7,
         "ranking": 8,
         "success": null,
         "explosiveness": null
@@ -95,40 +95,40 @@
       "atsPushes": 0
     },
     {
-      "teamId": 2390,
-      "spRating": 24.7,
+      "teamId": 251,
+      "spRating": 24.4,
       "spRanking": 5,
       "spOffense": {
-        "rating": 42.2,
-        "ranking": 2,
+        "rating": 33.8,
+        "ranking": 25,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 18.4,
-        "ranking": 24,
+        "rating": 10.8,
+        "ranking": 2,
         "success": null,
         "explosiveness": null
       },
-      "fpi": 23.602,
-      "fpiRanking": 5,
-      "elo": 1996,
-      "atsWins": 6,
-      "atsLosses": 7,
+      "fpi": 24.847,
+      "fpiRanking": 3,
+      "elo": 2002,
+      "atsWins": 7,
+      "atsLosses": 6,
       "atsPushes": 1
     },
     {
       "teamId": 254,
-      "spRating": 23.8,
+      "spRating": 24.1,
       "spRanking": 6,
       "spOffense": {
-        "rating": 41.4,
+        "rating": 41.5,
         "ranking": 3,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 17.5,
+        "rating": 17.3,
         "ranking": 21,
         "success": null,
         "explosiveness": null
@@ -141,18 +141,41 @@
       "atsPushes": 1
     },
     {
-      "teamId": 333,
-      "spRating": 23.8,
-      "spRanking": 6,
+      "teamId": 2390,
+      "spRating": 23.6,
+      "spRanking": 7,
       "spOffense": {
-        "rating": 36.7,
-        "ranking": 17,
+        "rating": 41.8,
+        "ranking": 2,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 14.4,
-        "ranking": 11,
+        "rating": 19.2,
+        "ranking": 26,
+        "success": null,
+        "explosiveness": null
+      },
+      "fpi": 23.602,
+      "fpiRanking": 5,
+      "elo": 1996,
+      "atsWins": 6,
+      "atsLosses": 7,
+      "atsPushes": 1
+    },
+    {
+      "teamId": 333,
+      "spRating": 23.4,
+      "spRanking": 8,
+      "spOffense": {
+        "rating": 37,
+        "ranking": 16,
+        "success": null,
+        "explosiveness": null
+      },
+      "spDefense": {
+        "rating": 15.2,
+        "ranking": 13,
         "success": null,
         "explosiveness": null
       },
@@ -165,16 +188,16 @@
     },
     {
       "teamId": 2633,
-      "spRating": 23.7,
-      "spRanking": 8,
+      "spRating": 22.8,
+      "spRanking": 9,
       "spOffense": {
-        "rating": 33,
-        "ranking": 27,
+        "rating": 32.4,
+        "ranking": 28,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 10.9,
+        "rating": 11.1,
         "ranking": 3,
         "success": null,
         "explosiveness": null
@@ -187,41 +210,18 @@
       "atsPushes": 1
     },
     {
-      "teamId": 251,
-      "spRating": 23,
-      "spRanking": 9,
-      "spOffense": {
-        "rating": 32.8,
-        "ranking": 28,
-        "success": null,
-        "explosiveness": null
-      },
-      "spDefense": {
-        "rating": 11.1,
-        "ranking": 4,
-        "success": null,
-        "explosiveness": null
-      },
-      "fpi": 24.847,
-      "fpiRanking": 3,
-      "elo": 2002,
-      "atsWins": 7,
-      "atsLosses": 6,
-      "atsPushes": 1
-    },
-    {
       "teamId": 84,
-      "spRating": 22.9,
+      "spRating": 21.4,
       "spRanking": 10,
       "spOffense": {
-        "rating": 33.9,
-        "ranking": 25,
+        "rating": 33.6,
+        "ranking": 26,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 10.4,
-        "ranking": 2,
+        "rating": 11.7,
+        "ranking": 5,
         "success": null,
         "explosiveness": null
       },
@@ -233,41 +233,18 @@
       "atsPushes": 0
     },
     {
-      "teamId": 2641,
-      "spRating": 21.1,
+      "teamId": 252,
+      "spRating": 20.6,
       "spRanking": 11,
       "spOffense": {
-        "rating": 38.8,
-        "ranking": 9,
+        "rating": 34.8,
+        "ranking": 21,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 19.4,
-        "ranking": 28,
-        "success": null,
-        "explosiveness": null
-      },
-      "fpi": 18.285,
-      "fpiRanking": 14,
-      "elo": 1890,
-      "atsWins": 8,
-      "atsLosses": 5,
-      "atsPushes": 1
-    },
-    {
-      "teamId": 252,
-      "spRating": 20.5,
-      "spRanking": 12,
-      "spOffense": {
-        "rating": 34.4,
-        "ranking": 22,
-        "success": null,
-        "explosiveness": null
-      },
-      "spDefense": {
-        "rating": 15.3,
-        "ranking": 14,
+        "rating": 15.7,
+        "ranking": 15,
         "success": null,
         "explosiveness": null
       },
@@ -279,32 +256,32 @@
       "atsPushes": 0
     },
     {
-      "teamId": 2294,
-      "spRating": 20.3,
-      "spRanking": 13,
+      "teamId": 2641,
+      "spRating": 20.5,
+      "spRanking": 12,
       "spOffense": {
-        "rating": 30.8,
-        "ranking": 36,
+        "rating": 38.8,
+        "ranking": 8,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 11.2,
-        "ranking": 5,
+        "rating": 19.9,
+        "ranking": 32,
         "success": null,
         "explosiveness": null
       },
-      "fpi": 17.507,
-      "fpiRanking": 16,
-      "elo": 1977,
-      "atsWins": 10,
-      "atsLosses": 3,
-      "atsPushes": 0
+      "fpi": 18.285,
+      "fpiRanking": 14,
+      "elo": 1890,
+      "atsWins": 8,
+      "atsLosses": 5,
+      "atsPushes": 1
     },
     {
       "teamId": 99,
       "spRating": 20,
-      "spRanking": 14,
+      "spRanking": 13,
       "spOffense": {
         "rating": 34.1,
         "ranking": 23,
@@ -326,16 +303,16 @@
     },
     {
       "teamId": 2483,
-      "spRating": 19.3,
-      "spRanking": 15,
+      "spRating": 19.4,
+      "spRanking": 14,
       "spOffense": {
         "rating": 35,
-        "ranking": 18,
+        "ranking": 19,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 16.5,
+        "rating": 16.4,
         "ranking": 18,
         "success": null,
         "explosiveness": null
@@ -348,17 +325,40 @@
       "atsPushes": 0
     },
     {
-      "teamId": 2335,
-      "spRating": 18.6,
-      "spRanking": 16,
+      "teamId": 2294,
+      "spRating": 19.1,
+      "spRanking": 15,
       "spOffense": {
-        "rating": 35,
-        "ranking": 18,
+        "rating": 30.3,
+        "ranking": 38,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 17.2,
+        "rating": 11.6,
+        "ranking": 4,
+        "success": null,
+        "explosiveness": null
+      },
+      "fpi": 17.507,
+      "fpiRanking": 16,
+      "elo": 1977,
+      "atsWins": 10,
+      "atsLosses": 3,
+      "atsPushes": 0
+    },
+    {
+      "teamId": 2335,
+      "spRating": 18.7,
+      "spRanking": 16,
+      "spOffense": {
+        "rating": 35,
+        "ranking": 19,
+        "success": null,
+        "explosiveness": null
+      },
+      "spDefense": {
+        "rating": 17.1,
         "ranking": 20,
         "success": null,
         "explosiveness": null
@@ -372,23 +372,46 @@
     },
     {
       "teamId": 12,
-      "spRating": 17.8,
+      "spRating": 18,
       "spRanking": 17,
       "spOffense": {
-        "rating": 37.9,
-        "ranking": 11,
+        "rating": 38,
+        "ranking": 10,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 21.1,
-        "ranking": 41,
+        "rating": 21,
+        "ranking": 38,
         "success": null,
         "explosiveness": null
       },
       "fpi": 13.34,
       "fpiRanking": 21,
       "elo": 1809,
+      "atsWins": 5,
+      "atsLosses": 7,
+      "atsPushes": 0
+    },
+    {
+      "teamId": 145,
+      "spRating": 17.7,
+      "spRanking": 18,
+      "spOffense": {
+        "rating": 36.9,
+        "ranking": 17,
+        "success": null,
+        "explosiveness": null
+      },
+      "spDefense": {
+        "rating": 20.6,
+        "ranking": 35,
+        "success": null,
+        "explosiveness": null
+      },
+      "fpi": 18.462,
+      "fpiRanking": 13,
+      "elo": 1875,
       "atsWins": 5,
       "atsLosses": 7,
       "atsPushes": 0
@@ -405,7 +428,7 @@
       },
       "spDefense": {
         "rating": 19.7,
-        "ranking": 31,
+        "ranking": 30,
         "success": null,
         "explosiveness": null
       },
@@ -417,40 +440,17 @@
       "atsPushes": 0
     },
     {
-      "teamId": 145,
-      "spRating": 17.6,
-      "spRanking": 19,
-      "spOffense": {
-        "rating": 36.9,
-        "ranking": 16,
-        "success": null,
-        "explosiveness": null
-      },
-      "spDefense": {
-        "rating": 20.7,
-        "ranking": 35,
-        "success": null,
-        "explosiveness": null
-      },
-      "fpi": 18.462,
-      "fpiRanking": 13,
-      "elo": 1875,
-      "atsWins": 5,
-      "atsLosses": 7,
-      "atsPushes": 0
-    },
-    {
       "teamId": 97,
-      "spRating": 17.2,
+      "spRating": 17.3,
       "spRanking": 20,
       "spOffense": {
-        "rating": 38.9,
-        "ranking": 8,
+        "rating": 39,
+        "ranking": 7,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 20.7,
+        "rating": 20.6,
         "ranking": 35,
         "success": null,
         "explosiveness": null
@@ -467,7 +467,7 @@
       "spRating": 15.5,
       "spRanking": 21,
       "spOffense": {
-        "rating": 29.1,
+        "rating": 29.2,
         "ranking": 45,
         "success": null,
         "explosiveness": null
@@ -486,41 +486,18 @@
       "atsPushes": 0
     },
     {
-      "teamId": 68,
+      "teamId": 167,
       "spRating": 14.7,
       "spRanking": 22,
       "spOffense": {
-        "rating": 39,
-        "ranking": 6,
-        "success": null,
-        "explosiveness": null
-      },
-      "spDefense": {
-        "rating": 25.6,
-        "ranking": 64,
-        "success": null,
-        "explosiveness": null
-      },
-      "fpi": 8.619,
-      "fpiRanking": 37,
-      "elo": 1672,
-      "atsWins": 5,
-      "atsLosses": 9,
-      "atsPushes": 0
-    },
-    {
-      "teamId": 167,
-      "spRating": 14.5,
-      "spRanking": 23,
-      "spOffense": {
-        "rating": 28.2,
-        "ranking": 57,
+        "rating": 28.3,
+        "ranking": 58,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
         "rating": 13.8,
-        "ranking": 8,
+        "ranking": 9,
         "success": null,
         "explosiveness": null
       },
@@ -533,16 +510,16 @@
     },
     {
       "teamId": 197,
-      "spRating": 14.1,
-      "spRanking": 24,
+      "spRating": 14.3,
+      "spRanking": 23,
       "spOffense": {
-        "rating": 40.2,
+        "rating": 40.3,
         "ranking": 5,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 27,
+        "rating": 26.9,
         "ranking": 77,
         "success": null,
         "explosiveness": null
@@ -579,11 +556,11 @@
     },
     {
       "teamId": 275,
-      "spRating": 13.9,
-      "spRanking": 26,
+      "spRating": 14,
+      "spRanking": 25,
       "spOffense": {
-        "rating": 26.3,
-        "ranking": 73,
+        "rating": 26.4,
+        "ranking": 71,
         "success": null,
         "explosiveness": null
       },
@@ -602,17 +579,17 @@
     },
     {
       "teamId": 248,
-      "spRating": 13.2,
-      "spRanking": 27,
+      "spRating": 13.4,
+      "spRanking": 26,
       "spOffense": {
-        "rating": 37.4,
-        "ranking": 13,
+        "rating": 37.5,
+        "ranking": 12,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 25.6,
-        "ranking": 64,
+        "rating": 25.4,
+        "ranking": 61,
         "success": null,
         "explosiveness": null
       },
@@ -626,7 +603,7 @@
     {
       "teamId": 158,
       "spRating": 12.9,
-      "spRanking": 28,
+      "spRanking": 27,
       "spOffense": {
         "rating": 29.9,
         "ranking": 42,
@@ -647,12 +624,35 @@
       "atsPushes": 1
     },
     {
+      "teamId": 68,
+      "spRating": 11.3,
+      "spRanking": 28,
+      "spOffense": {
+        "rating": 37.2,
+        "ranking": 15,
+        "success": null,
+        "explosiveness": null
+      },
+      "spDefense": {
+        "rating": 26.8,
+        "ranking": 76,
+        "success": null,
+        "explosiveness": null
+      },
+      "fpi": 8.619,
+      "fpiRanking": 37,
+      "elo": 1672,
+      "atsWins": 5,
+      "atsLosses": 9,
+      "atsPushes": 0
+    },
+    {
       "teamId": 213,
-      "spRating": 11.1,
+      "spRating": 11.2,
       "spRanking": 29,
       "spOffense": {
-        "rating": 29.6,
-        "ranking": 44,
+        "rating": 29.7,
+        "ranking": 43,
         "success": null,
         "explosiveness": null
       },
@@ -671,11 +671,11 @@
     },
     {
       "teamId": 2,
-      "spRating": 10.6,
+      "spRating": 10.5,
       "spRanking": 30,
       "spOffense": {
-        "rating": 28.8,
-        "ranking": 49,
+        "rating": 28.7,
+        "ranking": 53,
         "success": null,
         "explosiveness": null
       },
@@ -695,7 +695,7 @@
     {
       "teamId": 77,
       "spRating": 10.5,
-      "spRanking": 31,
+      "spRanking": 30,
       "spOffense": {
         "rating": 31.3,
         "ranking": 34,
@@ -704,7 +704,7 @@
       },
       "spDefense": {
         "rating": 20.4,
-        "ranking": 33,
+        "ranking": 34,
         "success": null,
         "explosiveness": null
       },
@@ -717,10 +717,10 @@
     },
     {
       "teamId": 2449,
-      "spRating": 10.3,
+      "spRating": 10.4,
       "spRanking": 32,
       "spOffense": {
-        "rating": 26.5,
+        "rating": 26.6,
         "ranking": 70,
         "success": null,
         "explosiveness": null
@@ -741,7 +741,7 @@
     {
       "teamId": 142,
       "spRating": 10.3,
-      "spRanking": 32,
+      "spRanking": 33,
       "spOffense": {
         "rating": 30.3,
         "ranking": 38,
@@ -763,11 +763,11 @@
     },
     {
       "teamId": 264,
-      "spRating": 10.1,
+      "spRating": 10.2,
       "spRanking": 34,
       "spOffense": {
         "rating": 29,
-        "ranking": 48,
+        "ranking": 47,
         "success": null,
         "explosiveness": null
       },
@@ -782,29 +782,6 @@
       "elo": 1753,
       "atsWins": 7,
       "atsLosses": 6,
-      "atsPushes": 0
-    },
-    {
-      "teamId": 201,
-      "spRating": 10,
-      "spRanking": 35,
-      "spOffense": {
-        "rating": 24.3,
-        "ranking": 87,
-        "success": null,
-        "explosiveness": null
-      },
-      "spDefense": {
-        "rating": 15.4,
-        "ranking": 15,
-        "success": null,
-        "explosiveness": null
-      },
-      "fpi": 14.856,
-      "fpiRanking": 19,
-      "elo": 1777,
-      "atsWins": 7,
-      "atsLosses": 5,
       "atsPushes": 0
     },
     {
@@ -831,12 +808,35 @@
       "atsPushes": 0
     },
     {
+      "teamId": 201,
+      "spRating": 10,
+      "spRanking": 35,
+      "spOffense": {
+        "rating": 24.3,
+        "ranking": 86,
+        "success": null,
+        "explosiveness": null
+      },
+      "spDefense": {
+        "rating": 15.3,
+        "ranking": 14,
+        "success": null,
+        "explosiveness": null
+      },
+      "fpi": 14.856,
+      "fpiRanking": 19,
+      "elo": 1777,
+      "atsWins": 7,
+      "atsLosses": 5,
+      "atsPushes": 0
+    },
+    {
       "teamId": 290,
       "spRating": 9.7,
       "spRanking": 37,
       "spOffense": {
         "rating": 31.6,
-        "ranking": 31,
+        "ranking": 32,
         "success": null,
         "explosiveness": null
       },
@@ -854,17 +854,40 @@
       "atsPushes": 0
     },
     {
-      "teamId": 258,
-      "spRating": 8.8,
+      "teamId": 239,
+      "spRating": 8.9,
       "spRanking": 38,
       "spOffense": {
-        "rating": 28.3,
-        "ranking": 55,
+        "rating": 27.7,
+        "ranking": 62,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 20.4,
+        "rating": 19,
+        "ranking": 24,
+        "success": null,
+        "explosiveness": null
+      },
+      "fpi": 10.454,
+      "fpiRanking": 31,
+      "elo": 1644,
+      "atsWins": 8,
+      "atsLosses": 4,
+      "atsPushes": 0
+    },
+    {
+      "teamId": 258,
+      "spRating": 8.9,
+      "spRanking": 38,
+      "spOffense": {
+        "rating": 28.4,
+        "ranking": 56,
+        "success": null,
+        "explosiveness": null
+      },
+      "spDefense": {
+        "rating": 20.3,
         "ranking": 33,
         "success": null,
         "explosiveness": null
@@ -878,11 +901,11 @@
     },
     {
       "teamId": 235,
-      "spRating": 8.8,
-      "spRanking": 38,
+      "spRating": 8.7,
+      "spRanking": 40,
       "spOffense": {
         "rating": 37.3,
-        "ranking": 15,
+        "ranking": 14,
         "success": null,
         "explosiveness": null
       },
@@ -900,35 +923,12 @@
       "atsPushes": 0
     },
     {
-      "teamId": 239,
-      "spRating": 8.7,
-      "spRanking": 40,
-      "spOffense": {
-        "rating": 27.6,
-        "ranking": 63,
-        "success": null,
-        "explosiveness": null
-      },
-      "spDefense": {
-        "rating": 19.1,
-        "ranking": 25,
-        "success": null,
-        "explosiveness": null
-      },
-      "fpi": 10.454,
-      "fpiRanking": 31,
-      "elo": 1644,
-      "atsWins": 8,
-      "atsLosses": 4,
-      "atsPushes": 0
-    },
-    {
       "teamId": 2579,
       "spRating": 8.5,
       "spRanking": 41,
       "spOffense": {
-        "rating": 29.1,
-        "ranking": 45,
+        "rating": 29,
+        "ranking": 47,
         "success": null,
         "explosiveness": null
       },
@@ -946,40 +946,17 @@
       "atsPushes": 0
     },
     {
-      "teamId": 2567,
-      "spRating": 7.7,
+      "teamId": 326,
+      "spRating": 7.8,
       "spRanking": 42,
       "spOffense": {
-        "rating": 32.5,
-        "ranking": 29,
+        "rating": 37.9,
+        "ranking": 11,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 24.6,
-        "ranking": 52,
-        "success": null,
-        "explosiveness": null
-      },
-      "fpi": 7.35,
-      "fpiRanking": 39,
-      "elo": 1649,
-      "atsWins": 3,
-      "atsLosses": 7,
-      "atsPushes": 2
-    },
-    {
-      "teamId": 326,
-      "spRating": 7.5,
-      "spRanking": 43,
-      "spOffense": {
-        "rating": 37.8,
-        "ranking": 12,
-        "success": null,
-        "explosiveness": null
-      },
-      "spDefense": {
-        "rating": 28.6,
+        "rating": 28.5,
         "ranking": 92,
         "success": null,
         "explosiveness": null
@@ -992,17 +969,40 @@
       "atsPushes": 0
     },
     {
+      "teamId": 2567,
+      "spRating": 7.8,
+      "spRanking": 42,
+      "spOffense": {
+        "rating": 32.5,
+        "ranking": 27,
+        "success": null,
+        "explosiveness": null
+      },
+      "spDefense": {
+        "rating": 24.5,
+        "ranking": 52,
+        "success": null,
+        "explosiveness": null
+      },
+      "fpi": 7.35,
+      "fpiRanking": 39,
+      "elo": 1649,
+      "atsWins": 3,
+      "atsLosses": 7,
+      "atsPushes": 2
+    },
+    {
       "teamId": 204,
-      "spRating": 7.4,
+      "spRating": 7.6,
       "spRanking": 44,
       "spOffense": {
-        "rating": 34.7,
+        "rating": 34.8,
         "ranking": 21,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 27,
+        "rating": 26.9,
         "ranking": 77,
         "success": null,
         "explosiveness": null
@@ -1016,11 +1016,11 @@
     },
     {
       "teamId": 96,
-      "spRating": 6.8,
+      "spRating": 6.7,
       "spRanking": 45,
       "spOffense": {
         "rating": 30,
-        "ranking": 40,
+        "ranking": 41,
         "success": null,
         "explosiveness": null
       },
@@ -1043,7 +1043,7 @@
       "spRanking": 46,
       "spOffense": {
         "rating": 28.1,
-        "ranking": 59,
+        "ranking": 61,
         "success": null,
         "explosiveness": null
       },
@@ -1062,17 +1062,17 @@
     },
     {
       "teamId": 309,
-      "spRating": 6.2,
+      "spRating": 6.1,
       "spRanking": 47,
       "spOffense": {
         "rating": 32.3,
-        "ranking": 30,
+        "ranking": 29,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
         "rating": 25.8,
-        "ranking": 69,
+        "ranking": 67,
         "success": null,
         "explosiveness": null
       },
@@ -1085,16 +1085,16 @@
     },
     {
       "teamId": 55,
-      "spRating": 5.5,
+      "spRating": 5.6,
       "spRanking": 48,
       "spOffense": {
         "rating": 28.4,
-        "ranking": 54,
+        "ranking": 56,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 23.9,
+        "rating": 23.8,
         "ranking": 49,
         "success": null,
         "explosiveness": null
@@ -1134,13 +1134,13 @@
       "spRating": 4.1,
       "spRanking": 50,
       "spOffense": {
-        "rating": 30.1,
-        "ranking": 39,
+        "rating": 30.2,
+        "ranking": 40,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 25,
+        "rating": 25.1,
         "ranking": 57,
         "success": null,
         "explosiveness": null
@@ -1164,7 +1164,7 @@
       },
       "spDefense": {
         "rating": 19.6,
-        "ranking": 30,
+        "ranking": 29,
         "success": null,
         "explosiveness": null
       },
@@ -1177,7 +1177,7 @@
     },
     {
       "teamId": 356,
-      "spRating": 3.7,
+      "spRating": 3.8,
       "spRanking": 52,
       "spOffense": {
         "rating": 27.3,
@@ -1200,17 +1200,17 @@
     },
     {
       "teamId": 221,
-      "spRating": 3.6,
+      "spRating": 3.7,
       "spRanking": 53,
       "spOffense": {
-        "rating": 24.6,
+        "rating": 24.7,
         "ranking": 83,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 21.8,
-        "ranking": 44,
+        "rating": 21.7,
+        "ranking": 43,
         "success": null,
         "explosiveness": null
       },
@@ -1223,11 +1223,11 @@
     },
     {
       "teamId": 153,
-      "spRating": 3.5,
+      "spRating": 3.6,
       "spRanking": 54,
       "spOffense": {
         "rating": 28.7,
-        "ranking": 51,
+        "ranking": 53,
         "success": null,
         "explosiveness": null
       },
@@ -1245,41 +1245,18 @@
       "atsPushes": 0
     },
     {
-      "teamId": 2226,
-      "spRating": 3.5,
-      "spRanking": 54,
-      "spOffense": {
-        "rating": 33.3,
-        "ranking": 26,
-        "success": null,
-        "explosiveness": null
-      },
-      "spDefense": {
-        "rating": 30.8,
-        "ranking": 106,
-        "success": null,
-        "explosiveness": null
-      },
-      "fpi": -6.455,
-      "fpiRanking": 95,
-      "elo": 1506,
-      "atsWins": 8,
-      "atsLosses": 5,
-      "atsPushes": 0
-    },
-    {
       "teamId": 2005,
-      "spRating": 3.4,
-      "spRanking": 56,
+      "spRating": 3.5,
+      "spRanking": 55,
       "spOffense": {
-        "rating": 28.8,
-        "ranking": 49,
+        "rating": 28.9,
+        "ranking": 50,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 26,
-        "ranking": 71,
+        "rating": 25.9,
+        "ranking": 68,
         "success": null,
         "explosiveness": null
       },
@@ -1291,18 +1268,41 @@
       "atsPushes": 0
     },
     {
-      "teamId": 2305,
-      "spRating": 3.2,
-      "spRanking": 57,
+      "teamId": 249,
+      "spRating": 3.4,
+      "spRanking": 56,
       "spOffense": {
-        "rating": 28.7,
+        "rating": 35.3,
+        "ranking": 18,
+        "success": null,
+        "explosiveness": null
+      },
+      "spDefense": {
+        "rating": 31.5,
+        "ranking": 107,
+        "success": null,
+        "explosiveness": null
+      },
+      "fpi": 0.786,
+      "fpiRanking": 66,
+      "elo": 1612,
+      "atsWins": 8,
+      "atsLosses": 5,
+      "atsPushes": 1
+    },
+    {
+      "teamId": 2305,
+      "spRating": 3.4,
+      "spRanking": 56,
+      "spOffense": {
+        "rating": 28.8,
         "ranking": 51,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 25.3,
-        "ranking": 59,
+        "rating": 25.2,
+        "ranking": 58,
         "success": null,
         "explosiveness": null
       },
@@ -1318,14 +1318,14 @@
       "spRating": 3.1,
       "spRanking": 58,
       "spOffense": {
-        "rating": 30.7,
+        "rating": 30.6,
         "ranking": 37,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 27.3,
-        "ranking": 82,
+        "rating": 27.4,
+        "ranking": 83,
         "success": null,
         "explosiveness": null
       },
@@ -1337,27 +1337,27 @@
       "atsPushes": 1
     },
     {
-      "teamId": 249,
-      "spRating": 3,
+      "teamId": 278,
+      "spRating": 2.9,
       "spRanking": 59,
       "spOffense": {
-        "rating": 34.8,
-        "ranking": 20,
+        "rating": 29,
+        "ranking": 47,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 31.4,
-        "ranking": 107,
+        "rating": 25.9,
+        "ranking": 68,
         "success": null,
         "explosiveness": null
       },
-      "fpi": 0.786,
-      "fpiRanking": 66,
-      "elo": 1612,
+      "fpi": -0.236,
+      "fpiRanking": 72,
+      "elo": 1522,
       "atsWins": 8,
       "atsLosses": 5,
-      "atsPushes": 1
+      "atsPushes": 0
     },
     {
       "teamId": 2711,
@@ -1365,13 +1365,13 @@
       "spRanking": 60,
       "spOffense": {
         "rating": 25.2,
-        "ranking": 81,
+        "ranking": 80,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 24,
-        "ranking": 51,
+        "rating": 23.9,
+        "ranking": 50,
         "success": null,
         "explosiveness": null
       },
@@ -1381,6 +1381,29 @@
       "atsWins": 4,
       "atsLosses": 9,
       "atsPushes": 0
+    },
+    {
+      "teamId": 2306,
+      "spRating": 2.6,
+      "spRanking": 61,
+      "spOffense": {
+        "rating": 28.2,
+        "ranking": 59,
+        "success": null,
+        "explosiveness": null
+      },
+      "spDefense": {
+        "rating": 26.6,
+        "ranking": 74,
+        "success": null,
+        "explosiveness": null
+      },
+      "fpi": 0.962,
+      "fpiRanking": 63,
+      "elo": 1429,
+      "atsWins": 5,
+      "atsLosses": 6,
+      "atsPushes": 1
     },
     {
       "teamId": 228,
@@ -1393,7 +1416,7 @@
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 17.9,
+        "rating": 17.8,
         "ranking": 22,
         "success": null,
         "explosiveness": null
@@ -1406,55 +1429,9 @@
       "atsPushes": 0
     },
     {
-      "teamId": 2306,
-      "spRating": 2.4,
-      "spRanking": 62,
-      "spOffense": {
-        "rating": 28.1,
-        "ranking": 59,
-        "success": null,
-        "explosiveness": null
-      },
-      "spDefense": {
-        "rating": 26.7,
-        "ranking": 75,
-        "success": null,
-        "explosiveness": null
-      },
-      "fpi": 0.962,
-      "fpiRanking": 63,
-      "elo": 1429,
-      "atsWins": 5,
-      "atsLosses": 6,
-      "atsPushes": 1
-    },
-    {
-      "teamId": 130,
-      "spRating": 2.4,
-      "spRanking": 62,
-      "spOffense": {
-        "rating": 18.8,
-        "ranking": 115,
-        "success": null,
-        "explosiveness": null
-      },
-      "spDefense": {
-        "rating": 14.9,
-        "ranking": 12,
-        "success": null,
-        "explosiveness": null
-      },
-      "fpi": 6.067,
-      "fpiRanking": 44,
-      "elo": 1549,
-      "atsWins": 4,
-      "atsLosses": 8,
-      "atsPushes": 0
-    },
-    {
       "teamId": 2628,
-      "spRating": 2.3,
-      "spRanking": 64,
+      "spRating": 2.5,
+      "spRanking": 63,
       "spOffense": {
         "rating": 22.4,
         "ranking": 94,
@@ -1462,8 +1439,8 @@
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 19.8,
-        "ranking": 32,
+        "rating": 19.7,
+        "ranking": 30,
         "success": null,
         "explosiveness": null
       },
@@ -1475,9 +1452,32 @@
       "atsPushes": 1
     },
     {
+      "teamId": 130,
+      "spRating": 2.4,
+      "spRanking": 64,
+      "spOffense": {
+        "rating": 18.8,
+        "ranking": 115,
+        "success": null,
+        "explosiveness": null
+      },
+      "spDefense": {
+        "rating": 14.9,
+        "ranking": 11,
+        "success": null,
+        "explosiveness": null
+      },
+      "fpi": 6.067,
+      "fpiRanking": 44,
+      "elo": 1549,
+      "atsWins": 4,
+      "atsLosses": 8,
+      "atsPushes": 0
+    },
+    {
       "teamId": 344,
       "spRating": 2.3,
-      "spRanking": 64,
+      "spRanking": 65,
       "spOffense": {
         "rating": 27,
         "ranking": 69,
@@ -1486,7 +1486,7 @@
       },
       "spDefense": {
         "rating": 25.7,
-        "ranking": 68,
+        "ranking": 66,
         "success": null,
         "explosiveness": null
       },
@@ -1509,7 +1509,7 @@
       },
       "spDefense": {
         "rating": 26.3,
-        "ranking": 72,
+        "ranking": 71,
         "success": null,
         "explosiveness": null
       },
@@ -1521,12 +1521,35 @@
       "atsPushes": 1
     },
     {
-      "teamId": 58,
-      "spRating": 1.2,
+      "teamId": 41,
+      "spRating": 1.4,
       "spRanking": 67,
       "spOffense": {
-        "rating": 25.4,
-        "ranking": 80,
+        "rating": 30.8,
+        "ranking": 35,
+        "success": null,
+        "explosiveness": null
+      },
+      "spDefense": {
+        "rating": 28.5,
+        "ranking": 92,
+        "success": null,
+        "explosiveness": null
+      },
+      "fpi": -2.161,
+      "fpiRanking": 79,
+      "elo": 1535,
+      "atsWins": 8,
+      "atsLosses": 5,
+      "atsPushes": 0
+    },
+    {
+      "teamId": 58,
+      "spRating": 1.1,
+      "spRanking": 68,
+      "spOffense": {
+        "rating": 25.3,
+        "ranking": 79,
         "success": null,
         "explosiveness": null
       },
@@ -1549,13 +1572,13 @@
       "spRanking": 68,
       "spOffense": {
         "rating": 28.2,
-        "ranking": 57,
+        "ranking": 59,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
         "rating": 25.9,
-        "ranking": 70,
+        "ranking": 68,
         "success": null,
         "explosiveness": null
       },
@@ -1567,41 +1590,41 @@
       "atsPushes": 0
     },
     {
-      "teamId": 278,
+      "teamId": 2226,
       "spRating": 0.9,
-      "spRanking": 69,
+      "spRanking": 70,
       "spOffense": {
-        "rating": 28.1,
-        "ranking": 59,
+        "rating": 31.7,
+        "ranking": 31,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 27.2,
-        "ranking": 80,
+        "rating": 31.7,
+        "ranking": 108,
         "success": null,
         "explosiveness": null
       },
-      "fpi": -0.236,
-      "fpiRanking": 72,
-      "elo": 1522,
+      "fpi": -6.455,
+      "fpiRanking": 95,
+      "elo": 1506,
       "atsWins": 8,
       "atsLosses": 5,
       "atsPushes": 0
     },
     {
       "teamId": 2439,
-      "spRating": 0.6,
-      "spRanking": 70,
+      "spRating": 0.7,
+      "spRanking": 71,
       "spOffense": {
-        "rating": 26,
-        "ranking": 76,
+        "rating": 26.1,
+        "ranking": 75,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 26.5,
-        "ranking": 74,
+        "rating": 26.4,
+        "ranking": 73,
         "success": null,
         "explosiveness": null
       },
@@ -1614,17 +1637,17 @@
     },
     {
       "teamId": 2116,
-      "spRating": 0.5,
-      "spRanking": 71,
+      "spRating": 0.6,
+      "spRanking": 72,
       "spOffense": {
-        "rating": 27.4,
-        "ranking": 65,
+        "rating": 27.5,
+        "ranking": 64,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 27.2,
-        "ranking": 80,
+        "rating": 27.1,
+        "ranking": 81,
         "success": null,
         "explosiveness": null
       },
@@ -1637,17 +1660,17 @@
     },
     {
       "teamId": 9,
-      "spRating": -0.3,
-      "spRanking": 72,
+      "spRating": -0.1,
+      "spRanking": 73,
       "spOffense": {
         "rating": 24.9,
-        "ranking": 82,
+        "ranking": 81,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 25.3,
-        "ranking": 59,
+        "rating": 25.2,
+        "ranking": 58,
         "success": null,
         "explosiveness": null
       },
@@ -1659,18 +1682,41 @@
       "atsPushes": 1
     },
     {
+      "teamId": 349,
+      "spRating": -0.3,
+      "spRanking": 74,
+      "spOffense": {
+        "rating": 28.8,
+        "ranking": 51,
+        "success": null,
+        "explosiveness": null
+      },
+      "spDefense": {
+        "rating": 30.3,
+        "ranking": 104,
+        "success": null,
+        "explosiveness": null
+      },
+      "fpi": -2.707,
+      "fpiRanking": 80,
+      "elo": 1500,
+      "atsWins": 5,
+      "atsLosses": 6,
+      "atsPushes": 1
+    },
+    {
       "teamId": 259,
       "spRating": -0.4,
-      "spRanking": 73,
+      "spRanking": 75,
       "spOffense": {
         "rating": 26.3,
-        "ranking": 73,
+        "ranking": 74,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
         "rating": 27,
-        "ranking": 77,
+        "ranking": 80,
         "success": null,
         "explosiveness": null
       },
@@ -1682,41 +1728,18 @@
       "atsPushes": 0
     },
     {
-      "teamId": 41,
-      "spRating": -0.4,
-      "spRanking": 73,
-      "spOffense": {
-        "rating": 30,
-        "ranking": 40,
-        "success": null,
-        "explosiveness": null
-      },
-      "spDefense": {
-        "rating": 29.5,
-        "ranking": 95,
-        "success": null,
-        "explosiveness": null
-      },
-      "fpi": -2.161,
-      "fpiRanking": 79,
-      "elo": 1535,
-      "atsWins": 8,
-      "atsLosses": 5,
-      "atsPushes": 0
-    },
-    {
       "teamId": 66,
-      "spRating": -1,
-      "spRanking": 75,
+      "spRating": -0.9,
+      "spRanking": 76,
       "spOffense": {
         "rating": 28.6,
-        "ranking": 53,
+        "ranking": 55,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 29.5,
-        "ranking": 95,
+        "rating": 29.4,
+        "ranking": 96,
         "success": null,
         "explosiveness": null
       },
@@ -1730,10 +1753,10 @@
     {
       "teamId": 195,
       "spRating": -1.6,
-      "spRanking": 76,
+      "spRanking": 77,
       "spOffense": {
         "rating": 25.6,
-        "ranking": 79,
+        "ranking": 78,
         "success": null,
         "explosiveness": null
       },
@@ -1752,17 +1775,17 @@
     },
     {
       "teamId": 193,
-      "spRating": -1.8,
-      "spRanking": 77,
+      "spRating": -1.7,
+      "spRanking": 78,
       "spOffense": {
         "rating": 24.6,
-        "ranking": 83,
+        "ranking": 84,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 25.6,
-        "ranking": 64,
+        "rating": 25.5,
+        "ranking": 62,
         "success": null,
         "explosiveness": null
       },
@@ -1774,40 +1797,40 @@
       "atsPushes": 0
     },
     {
-      "teamId": 349,
-      "spRating": -1.8,
-      "spRanking": 77,
+      "teamId": 152,
+      "spRating": -2.3,
+      "spRanking": 79,
       "spOffense": {
-        "rating": 28.3,
-        "ranking": 55,
+        "rating": 27.1,
+        "ranking": 67,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 30.4,
-        "ranking": 104,
+        "rating": 30,
+        "ranking": 100,
         "success": null,
         "explosiveness": null
       },
-      "fpi": -2.707,
-      "fpiRanking": 80,
-      "elo": 1500,
-      "atsWins": 5,
-      "atsLosses": 6,
-      "atsPushes": 1
+      "fpi": -0.217,
+      "fpiRanking": 71,
+      "elo": 1397,
+      "atsWins": 4,
+      "atsLosses": 8,
+      "atsPushes": 0
     },
     {
       "teamId": 2132,
-      "spRating": -2.2,
-      "spRanking": 79,
+      "spRating": -2.5,
+      "spRanking": 80,
       "spOffense": {
-        "rating": 31.5,
-        "ranking": 32,
+        "rating": 31.8,
+        "ranking": 30,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 33.7,
+        "rating": 33.9,
         "ranking": 117,
         "success": null,
         "explosiveness": null
@@ -1820,55 +1843,9 @@
       "atsPushes": 0
     },
     {
-      "teamId": 152,
-      "spRating": -2.4,
-      "spRanking": 80,
-      "spOffense": {
-        "rating": 27.1,
-        "ranking": 68,
-        "success": null,
-        "explosiveness": null
-      },
-      "spDefense": {
-        "rating": 30,
-        "ranking": 101,
-        "success": null,
-        "explosiveness": null
-      },
-      "fpi": -0.217,
-      "fpiRanking": 71,
-      "elo": 1397,
-      "atsWins": 4,
-      "atsLosses": 8,
-      "atsPushes": 0
-    },
-    {
-      "teamId": 2426,
-      "spRating": -2.4,
-      "spRanking": 80,
-      "spOffense": {
-        "rating": 31.1,
-        "ranking": 35,
-        "success": null,
-        "explosiveness": null
-      },
-      "spDefense": {
-        "rating": 33.2,
-        "ranking": 115,
-        "success": null,
-        "explosiveness": null
-      },
-      "fpi": -5.192,
-      "fpiRanking": 91,
-      "elo": 1476,
-      "atsWins": 4,
-      "atsLosses": 7,
-      "atsPushes": 1
-    },
-    {
       "teamId": 38,
-      "spRating": -2.7,
-      "spRanking": 82,
+      "spRating": -2.6,
+      "spRanking": 81,
       "spOffense": {
         "rating": 26.4,
         "ranking": 71,
@@ -1876,7 +1853,7 @@
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 27.8,
+        "rating": 27.7,
         "ranking": 87,
         "success": null,
         "explosiveness": null
@@ -1890,11 +1867,11 @@
     },
     {
       "teamId": 120,
-      "spRating": -2.9,
-      "spRanking": 83,
+      "spRating": -2.8,
+      "spRanking": 82,
       "spOffense": {
-        "rating": 26.3,
-        "ranking": 73,
+        "rating": 26.4,
+        "ranking": 71,
         "success": null,
         "explosiveness": null
       },
@@ -1912,32 +1889,9 @@
       "atsPushes": 0
     },
     {
-      "teamId": 238,
-      "spRating": -3,
-      "spRanking": 84,
-      "spOffense": {
-        "rating": 22.2,
-        "ranking": 96,
-        "success": null,
-        "explosiveness": null
-      },
-      "spDefense": {
-        "rating": 26.9,
-        "ranking": 76,
-        "success": null,
-        "explosiveness": null
-      },
-      "fpi": 1.513,
-      "fpiRanking": 60,
-      "elo": 1546,
-      "atsWins": 6,
-      "atsLosses": 5,
-      "atsPushes": 1
-    },
-    {
       "teamId": 135,
-      "spRating": -3,
-      "spRanking": 84,
+      "spRating": -3.1,
+      "spRanking": 83,
       "spOffense": {
         "rating": 19,
         "ranking": 113,
@@ -1958,9 +1912,32 @@
       "atsPushes": 0
     },
     {
+      "teamId": 238,
+      "spRating": -3.1,
+      "spRanking": 83,
+      "spOffense": {
+        "rating": 22.1,
+        "ranking": 97,
+        "success": null,
+        "explosiveness": null
+      },
+      "spDefense": {
+        "rating": 26.9,
+        "ranking": 77,
+        "success": null,
+        "explosiveness": null
+      },
+      "fpi": 1.513,
+      "fpiRanking": 60,
+      "elo": 1546,
+      "atsWins": 6,
+      "atsLosses": 5,
+      "atsPushes": 1
+    },
+    {
       "teamId": 2440,
-      "spRating": -3.7,
-      "spRanking": 86,
+      "spRating": -3.6,
+      "spRanking": 85,
       "spOffense": {
         "rating": 18.3,
         "ranking": 117,
@@ -1981,17 +1958,40 @@
       "atsPushes": 1
     },
     {
-      "teamId": 2751,
-      "spRating": -4.1,
-      "spRanking": 87,
+      "teamId": 2426,
+      "spRating": -3.7,
+      "spRanking": 86,
       "spOffense": {
-        "rating": 19.5,
-        "ranking": 105,
+        "rating": 30.7,
+        "ranking": 36,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 24.9,
+        "rating": 33.9,
+        "ranking": 117,
+        "success": null,
+        "explosiveness": null
+      },
+      "fpi": -5.192,
+      "fpiRanking": 91,
+      "elo": 1476,
+      "atsWins": 4,
+      "atsLosses": 7,
+      "atsPushes": 1
+    },
+    {
+      "teamId": 2751,
+      "spRating": -4,
+      "spRanking": 87,
+      "spOffense": {
+        "rating": 19.5,
+        "ranking": 106,
+        "success": null,
+        "explosiveness": null
+      },
+      "spDefense": {
+        "rating": 24.8,
         "ranking": 56,
         "success": null,
         "explosiveness": null
@@ -2009,13 +2009,13 @@
       "spRanking": 88,
       "spOffense": {
         "rating": 19.4,
-        "ranking": 106,
+        "ranking": 107,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
         "rating": 25.3,
-        "ranking": 59,
+        "ranking": 60,
         "success": null,
         "explosiveness": null
       },
@@ -2027,32 +2027,9 @@
       "atsPushes": 1
     },
     {
-      "teamId": 151,
-      "spRating": -4.7,
-      "spRanking": 89,
-      "spOffense": {
-        "rating": 18.5,
-        "ranking": 116,
-        "success": null,
-        "explosiveness": null
-      },
-      "spDefense": {
-        "rating": 23.9,
-        "ranking": 49,
-        "success": null,
-        "explosiveness": null
-      },
-      "fpi": -6.613,
-      "fpiRanking": 96,
-      "elo": 1366,
-      "atsWins": 6,
-      "atsLosses": 6,
-      "atsPushes": 0
-    },
-    {
       "teamId": 2026,
       "spRating": -4.8,
-      "spRanking": 90,
+      "spRanking": 89,
       "spOffense": {
         "rating": 20.9,
         "ranking": 102,
@@ -2061,7 +2038,7 @@
       },
       "spDefense": {
         "rating": 25.6,
-        "ranking": 64,
+        "ranking": 65,
         "success": null,
         "explosiveness": null
       },
@@ -2073,8 +2050,31 @@
       "atsPushes": 0
     },
     {
+      "teamId": 151,
+      "spRating": -4.8,
+      "spRanking": 89,
+      "spOffense": {
+        "rating": 18.5,
+        "ranking": 116,
+        "success": null,
+        "explosiveness": null
+      },
+      "spDefense": {
+        "rating": 23.9,
+        "ranking": 50,
+        "success": null,
+        "explosiveness": null
+      },
+      "fpi": -6.613,
+      "fpiRanking": 96,
+      "elo": 1366,
+      "atsWins": 6,
+      "atsLosses": 6,
+      "atsPushes": 0
+    },
+    {
       "teamId": 5,
-      "spRating": -5.2,
+      "spRating": -5.3,
       "spRanking": 91,
       "spOffense": {
         "rating": 18.1,
@@ -2084,7 +2084,7 @@
       },
       "spDefense": {
         "rating": 24.6,
-        "ranking": 52,
+        "ranking": 53,
         "success": null,
         "explosiveness": null
       },
@@ -2097,16 +2097,16 @@
     },
     {
       "teamId": 21,
-      "spRating": -5.5,
+      "spRating": -5.4,
       "spRanking": 92,
       "spOffense": {
-        "rating": 21.6,
+        "rating": 21.7,
         "ranking": 100,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 28.6,
+        "rating": 28.5,
         "ranking": 92,
         "success": null,
         "explosiveness": null
@@ -2119,32 +2119,9 @@
       "atsPushes": 0
     },
     {
-      "teamId": 2084,
+      "teamId": 277,
       "spRating": -5.7,
       "spRanking": 93,
-      "spOffense": {
-        "rating": 19.2,
-        "ranking": 110,
-        "success": null,
-        "explosiveness": null
-      },
-      "spDefense": {
-        "rating": 25.2,
-        "ranking": 58,
-        "success": null,
-        "explosiveness": null
-      },
-      "fpi": -10.197,
-      "fpiRanking": 105,
-      "elo": 1402,
-      "atsWins": 9,
-      "atsLosses": 4,
-      "atsPushes": 1
-    },
-    {
-      "teamId": 277,
-      "spRating": -5.9,
-      "spRanking": 94,
       "spOffense": {
         "rating": 31.4,
         "ranking": 33,
@@ -2152,7 +2129,7 @@
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 37.3,
+        "rating": 37.2,
         "ranking": 133,
         "success": null,
         "explosiveness": null
@@ -2165,35 +2142,12 @@
       "atsPushes": 1
     },
     {
-      "teamId": 338,
-      "spRating": -5.9,
+      "teamId": 8,
+      "spRating": -6.1,
       "spRanking": 94,
       "spOffense": {
-        "rating": 24.4,
-        "ranking": 86,
-        "success": null,
-        "explosiveness": null
-      },
-      "spDefense": {
-        "rating": 29.6,
-        "ranking": 99,
-        "success": null,
-        "explosiveness": null
-      },
-      "fpi": -9.763,
-      "fpiRanking": 103,
-      "elo": 1335,
-      "atsWins": 9,
-      "atsLosses": 4,
-      "atsPushes": 0
-    },
-    {
-      "teamId": 8,
-      "spRating": -6,
-      "spRanking": 96,
-      "spOffense": {
         "rating": 21.9,
-        "ranking": 99,
+        "ranking": 98,
         "success": null,
         "explosiveness": null
       },
@@ -2211,12 +2165,81 @@
       "atsPushes": 0
     },
     {
-      "teamId": 24,
-      "spRating": -7.1,
+      "teamId": 2084,
+      "spRating": -6.2,
+      "spRanking": 95,
+      "spOffense": {
+        "rating": 19.7,
+        "ranking": 104,
+        "success": null,
+        "explosiveness": null
+      },
+      "spDefense": {
+        "rating": 26.6,
+        "ranking": 74,
+        "success": null,
+        "explosiveness": null
+      },
+      "fpi": -10.197,
+      "fpiRanking": 105,
+      "elo": 1402,
+      "atsWins": 9,
+      "atsLosses": 4,
+      "atsPushes": 1
+    },
+    {
+      "teamId": 338,
+      "spRating": -6.3,
+      "spRanking": 96,
+      "spOffense": {
+        "rating": 24.1,
+        "ranking": 88,
+        "success": null,
+        "explosiveness": null
+      },
+      "spDefense": {
+        "rating": 30,
+        "ranking": 100,
+        "success": null,
+        "explosiveness": null
+      },
+      "fpi": -9.763,
+      "fpiRanking": 103,
+      "elo": 1335,
+      "atsWins": 9,
+      "atsLosses": 4,
+      "atsPushes": 0
+    },
+    {
+      "teamId": 328,
+      "spRating": -6.9,
       "spRanking": 97,
       "spOffense": {
-        "rating": 25.8,
-        "ranking": 78,
+        "rating": 19.2,
+        "ranking": 111,
+        "success": null,
+        "explosiveness": null
+      },
+      "spDefense": {
+        "rating": 24.7,
+        "ranking": 54,
+        "success": null,
+        "explosiveness": null
+      },
+      "fpi": -4.486,
+      "fpiRanking": 85,
+      "elo": 1383,
+      "atsWins": 7,
+      "atsLosses": 5,
+      "atsPushes": 0
+    },
+    {
+      "teamId": 24,
+      "spRating": -7,
+      "spRanking": 98,
+      "spOffense": {
+        "rating": 25.9,
+        "ranking": 77,
         "success": null,
         "explosiveness": null
       },
@@ -2234,29 +2257,6 @@
       "atsPushes": 0
     },
     {
-      "teamId": 328,
-      "spRating": -7.1,
-      "spRanking": 97,
-      "spOffense": {
-        "rating": 19.1,
-        "ranking": 112,
-        "success": null,
-        "explosiveness": null
-      },
-      "spDefense": {
-        "rating": 24.8,
-        "ranking": 55,
-        "success": null,
-        "explosiveness": null
-      },
-      "fpi": -4.486,
-      "fpiRanking": 85,
-      "elo": 1383,
-      "atsWins": 7,
-      "atsLosses": 5,
-      "atsPushes": 0
-    },
-    {
       "teamId": 183,
       "spRating": -7.2,
       "spRanking": 99,
@@ -2268,7 +2268,7 @@
       },
       "spDefense": {
         "rating": 29.8,
-        "ranking": 100,
+        "ranking": 99,
         "success": null,
         "explosiveness": null
       },
@@ -2291,7 +2291,7 @@
       },
       "spDefense": {
         "rating": 33.9,
-        "ranking": 119,
+        "ranking": 117,
         "success": null,
         "explosiveness": null
       },
@@ -2304,17 +2304,17 @@
     },
     {
       "teamId": 2247,
-      "spRating": -8.4,
+      "spRating": -8.5,
       "spRanking": 101,
       "spOffense": {
-        "rating": 27.2,
+        "rating": 27.1,
         "ranking": 67,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
         "rating": 34.6,
-        "ranking": 122,
+        "ranking": 123,
         "success": null,
         "explosiveness": null
       },
@@ -2327,11 +2327,11 @@
     },
     {
       "teamId": 2509,
-      "spRating": -8.5,
+      "spRating": -8.6,
       "spRanking": 102,
       "spOffense": {
         "rating": 24.3,
-        "ranking": 87,
+        "ranking": 86,
         "success": null,
         "explosiveness": null
       },
@@ -2349,31 +2349,8 @@
       "atsPushes": 0
     },
     {
-      "teamId": 6,
-      "spRating": -9,
-      "spRanking": 103,
-      "spOffense": {
-        "rating": 26.4,
-        "ranking": 71,
-        "success": null,
-        "explosiveness": null
-      },
-      "spDefense": {
-        "rating": 34.9,
-        "ranking": 126,
-        "success": null,
-        "explosiveness": null
-      },
-      "fpi": -10.979,
-      "fpiRanking": 107,
-      "elo": 1353,
-      "atsWins": 7,
-      "atsLosses": 6,
-      "atsPushes": 0
-    },
-    {
       "teamId": 2032,
-      "spRating": -9,
+      "spRating": -9.1,
       "spRanking": 103,
       "spOffense": {
         "rating": 22.5,
@@ -2382,7 +2359,7 @@
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 30.5,
+        "rating": 30.6,
         "ranking": 105,
         "success": null,
         "explosiveness": null
@@ -2396,17 +2373,17 @@
     },
     {
       "teamId": 2655,
-      "spRating": -9.1,
-      "spRanking": 105,
+      "spRating": -9.2,
+      "spRanking": 104,
       "spOffense": {
         "rating": 19.6,
-        "ranking": 104,
+        "ranking": 105,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 29.5,
-        "ranking": 95,
+        "rating": 29.6,
+        "ranking": 98,
         "success": null,
         "explosiveness": null
       },
@@ -2419,17 +2396,17 @@
     },
     {
       "teamId": 2393,
-      "spRating": -9.4,
-      "spRanking": 106,
+      "spRating": -9.3,
+      "spRanking": 105,
       "spOffense": {
         "rating": 24.6,
-        "ranking": 83,
+        "ranking": 84,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
         "rating": 35,
-        "ranking": 127,
+        "ranking": 126,
         "success": null,
         "explosiveness": null
       },
@@ -2441,55 +2418,9 @@
       "atsPushes": 0
     },
     {
-      "teamId": 2229,
-      "spRating": -9.8,
-      "spRanking": 107,
-      "spOffense": {
-        "rating": 18.1,
-        "ranking": 119,
-        "success": null,
-        "explosiveness": null
-      },
-      "spDefense": {
-        "rating": 26.3,
-        "ranking": 72,
-        "success": null,
-        "explosiveness": null
-      },
-      "fpi": -13.377,
-      "fpiRanking": 115,
-      "elo": 1307,
-      "atsWins": 3,
-      "atsLosses": 7,
-      "atsPushes": 2
-    },
-    {
-      "teamId": 276,
-      "spRating": -9.8,
-      "spRanking": 107,
-      "spOffense": {
-        "rating": 22.5,
-        "ranking": 92,
-        "success": null,
-        "explosiveness": null
-      },
-      "spDefense": {
-        "rating": 32.5,
-        "ranking": 112,
-        "success": null,
-        "explosiveness": null
-      },
-      "fpi": -15.132,
-      "fpiRanking": 120,
-      "elo": 1267,
-      "atsWins": 4,
-      "atsLosses": 8,
-      "atsPushes": 0
-    },
-    {
       "teamId": 113,
       "spRating": -9.9,
-      "spRanking": 109,
+      "spRanking": 106,
       "spOffense": {
         "rating": 18.3,
         "ranking": 117,
@@ -2497,7 +2428,7 @@
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 28.1,
+        "rating": 28,
         "ranking": 88,
         "success": null,
         "explosiveness": null
@@ -2510,11 +2441,57 @@
       "atsPushes": 1
     },
     {
+      "teamId": 276,
+      "spRating": -9.9,
+      "spRanking": 106,
+      "spOffense": {
+        "rating": 22.5,
+        "ranking": 92,
+        "success": null,
+        "explosiveness": null
+      },
+      "spDefense": {
+        "rating": 32.6,
+        "ranking": 112,
+        "success": null,
+        "explosiveness": null
+      },
+      "fpi": -15.132,
+      "fpiRanking": 120,
+      "elo": 1267,
+      "atsWins": 4,
+      "atsLosses": 8,
+      "atsPushes": 0
+    },
+    {
+      "teamId": 2229,
+      "spRating": -9.9,
+      "spRanking": 106,
+      "spOffense": {
+        "rating": 18.1,
+        "ranking": 119,
+        "success": null,
+        "explosiveness": null
+      },
+      "spDefense": {
+        "rating": 26.3,
+        "ranking": 71,
+        "success": null,
+        "explosiveness": null
+      },
+      "fpi": -13.377,
+      "fpiRanking": 115,
+      "elo": 1307,
+      "atsWins": 3,
+      "atsLosses": 7,
+      "atsPushes": 2
+    },
+    {
       "teamId": 324,
       "spRating": -10.5,
-      "spRanking": 110,
+      "spRanking": 109,
       "spOffense": {
-        "rating": 22,
+        "rating": 21.9,
         "ranking": 98,
         "success": null,
         "explosiveness": null
@@ -2534,8 +2511,8 @@
     },
     {
       "teamId": 218,
-      "spRating": -10.7,
-      "spRanking": 111,
+      "spRating": -10.8,
+      "spRanking": 110,
       "spOffense": {
         "rating": 24,
         "ranking": 89,
@@ -2543,7 +2520,7 @@
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 35.5,
+        "rating": 35.6,
         "ranking": 129,
         "success": null,
         "explosiveness": null
@@ -2554,6 +2531,29 @@
       "atsWins": 5,
       "atsLosses": 5,
       "atsPushes": 2
+    },
+    {
+      "teamId": 6,
+      "spRating": -11.1,
+      "spRanking": 111,
+      "spOffense": {
+        "rating": 24.8,
+        "ranking": 82,
+        "success": null,
+        "explosiveness": null
+      },
+      "spDefense": {
+        "rating": 35.5,
+        "ranking": 128,
+        "success": null,
+        "explosiveness": null
+      },
+      "fpi": -10.979,
+      "fpiRanking": 107,
+      "elo": 1353,
+      "atsWins": 7,
+      "atsLosses": 6,
+      "atsPushes": 0
     },
     {
       "teamId": 62,
@@ -2626,17 +2626,17 @@
     },
     {
       "teamId": 103,
-      "spRating": -11.5,
+      "spRating": -11.4,
       "spRanking": 115,
       "spOffense": {
         "rating": 19.4,
-        "ranking": 106,
+        "ranking": 107,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
         "rating": 29.5,
-        "ranking": 95,
+        "ranking": 97,
         "success": null,
         "explosiveness": null
       },
@@ -2652,7 +2652,7 @@
       "spRating": -12.2,
       "spRanking": 116,
       "spOffense": {
-        "rating": 16.9,
+        "rating": 17,
         "ranking": 123,
         "success": null,
         "explosiveness": null
@@ -2672,17 +2672,17 @@
     },
     {
       "teamId": 265,
-      "spRating": -13,
+      "spRating": -12.8,
       "spRanking": 117,
       "spOffense": {
-        "rating": 17.3,
+        "rating": 17.4,
         "ranking": 122,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 28.7,
-        "ranking": 94,
+        "rating": 28.6,
+        "ranking": 95,
         "success": null,
         "explosiveness": null
       },
@@ -2695,7 +2695,7 @@
     },
     {
       "teamId": 23,
-      "spRating": -13.3,
+      "spRating": -13.2,
       "spRanking": 118,
       "spOffense": {
         "rating": 14.9,
@@ -2728,7 +2728,7 @@
       },
       "spDefense": {
         "rating": 31.4,
-        "ranking": 107,
+        "ranking": 106,
         "success": null,
         "explosiveness": null
       },
@@ -2745,12 +2745,12 @@
       "spRanking": 120,
       "spOffense": {
         "rating": 29.1,
-        "ranking": 45,
+        "ranking": 46,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 43.6,
+        "rating": 43.5,
         "ranking": 138,
         "success": null,
         "explosiveness": null
@@ -2774,7 +2774,7 @@
       },
       "spDefense": {
         "rating": 35.3,
-        "ranking": 128,
+        "ranking": 127,
         "success": null,
         "explosiveness": null
       },
@@ -2791,13 +2791,13 @@
       "spRanking": 122,
       "spOffense": {
         "rating": 19.2,
-        "ranking": 110,
+        "ranking": 111,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
         "rating": 33.7,
-        "ranking": 117,
+        "ranking": 116,
         "success": null,
         "explosiveness": null
       },
@@ -2810,17 +2810,17 @@
     },
     {
       "teamId": 2572,
-      "spRating": -15.6,
+      "spRating": -15.7,
       "spRanking": 123,
       "spOffense": {
         "rating": 21.6,
-        "ranking": 100,
+        "ranking": 101,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
         "rating": 35.6,
-        "ranking": 130,
+        "ranking": 129,
         "success": null,
         "explosiveness": null
       },
@@ -2833,11 +2833,11 @@
     },
     {
       "teamId": 242,
-      "spRating": -16.8,
+      "spRating": -16.9,
       "spRanking": 124,
       "spOffense": {
-        "rating": 19.4,
-        "ranking": 106,
+        "rating": 19.3,
+        "ranking": 109,
         "success": null,
         "explosiveness": null
       },
@@ -2855,40 +2855,17 @@
       "atsPushes": 0
     },
     {
-      "teamId": 295,
-      "spRating": -17.1,
+      "teamId": 2199,
+      "spRating": -17.2,
       "spRanking": 125,
       "spOffense": {
-        "rating": 12.7,
-        "ranking": 134,
+        "rating": 15.1,
+        "ranking": 125,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 28.1,
-        "ranking": 88,
-        "success": null,
-        "explosiveness": null
-      },
-      "fpi": -15.93,
-      "fpiRanking": 124,
-      "elo": 1163,
-      "atsWins": 3,
-      "atsLosses": 9,
-      "atsPushes": 0
-    },
-    {
-      "teamId": 2199,
-      "spRating": -17.3,
-      "spRanking": 126,
-      "spOffense": {
-        "rating": 15,
-        "ranking": 126,
-        "success": null,
-        "explosiveness": null
-      },
-      "spDefense": {
-        "rating": 32.2,
+        "rating": 32.1,
         "ranking": 111,
         "success": null,
         "explosiveness": null
@@ -2901,24 +2878,24 @@
       "atsPushes": 0
     },
     {
-      "teamId": 2653,
-      "spRating": -17.9,
-      "spRanking": 127,
+      "teamId": 295,
+      "spRating": -17.2,
+      "spRanking": 125,
       "spOffense": {
-        "rating": 13.7,
-        "ranking": 132,
+        "rating": 12.7,
+        "ranking": 134,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 30.1,
-        "ranking": 102,
+        "rating": 28.1,
+        "ranking": 89,
         "success": null,
         "explosiveness": null
       },
-      "fpi": -15.187,
-      "fpiRanking": 121,
-      "elo": 1175,
+      "fpi": -15.93,
+      "fpiRanking": 124,
+      "elo": 1163,
       "atsWins": 3,
       "atsLosses": 9,
       "atsPushes": 0
@@ -2947,6 +2924,29 @@
       "atsPushes": 0
     },
     {
+      "teamId": 2653,
+      "spRating": -18,
+      "spRanking": 128,
+      "spOffense": {
+        "rating": 13.6,
+        "ranking": 132,
+        "success": null,
+        "explosiveness": null
+      },
+      "spDefense": {
+        "rating": 30.1,
+        "ranking": 102,
+        "success": null,
+        "explosiveness": null
+      },
+      "fpi": -15.187,
+      "fpiRanking": 121,
+      "elo": 1175,
+      "atsWins": 3,
+      "atsLosses": 9,
+      "atsPushes": 0
+    },
+    {
       "teamId": 166,
       "spRating": -18.6,
       "spRanking": 129,
@@ -2957,7 +2957,7 @@
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 34.6,
+        "rating": 34.5,
         "ranking": 122,
         "success": null,
         "explosiveness": null
@@ -3017,7 +3017,7 @@
     },
     {
       "teamId": 2309,
-      "spRating": -23.2,
+      "spRating": -23.1,
       "spRanking": 132,
       "spOffense": {
         "rating": 10.4,
@@ -3040,7 +3040,7 @@
     },
     {
       "teamId": 2433,
-      "spRating": -23.7,
+      "spRating": -23.8,
       "spRanking": 133,
       "spOffense": {
         "rating": 14.7,
@@ -3086,16 +3086,16 @@
     },
     {
       "teamId": 2429,
-      "spRating": -24.8,
+      "spRating": -24.9,
       "spRanking": 135,
       "spOffense": {
-        "rating": 15.2,
+        "rating": 15.1,
         "ranking": 125,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 40.3,
+        "rating": 40.4,
         "ranking": 137,
         "success": null,
         "explosiveness": null
@@ -3109,10 +3109,10 @@
     },
     {
       "teamId": 16,
-      "spRating": -26.4,
+      "spRating": -26.3,
       "spRanking": 136,
       "spOffense": {
-        "rating": 8.8,
+        "rating": 8.9,
         "ranking": 138,
         "success": null,
         "explosiveness": null
@@ -3132,7 +3132,7 @@
     },
     {
       "teamId": 2459,
-      "spRating": -27.4,
+      "spRating": -27.3,
       "spRanking": 137,
       "spOffense": {
         "rating": 14.2,
@@ -3141,7 +3141,7 @@
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 39.9,
+        "rating": 39.8,
         "ranking": 136,
         "success": null,
         "explosiveness": null
@@ -3158,13 +3158,13 @@
       "spRating": -29.6,
       "spRanking": 138,
       "spOffense": {
-        "rating": 9.8,
+        "rating": 9.9,
         "ranking": 137,
         "success": null,
         "explosiveness": null
       },
       "spDefense": {
-        "rating": 37.9,
+        "rating": 37.8,
         "ranking": 135,
         "success": null,
         "explosiveness": null

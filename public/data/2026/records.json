@@ -241,10 +241,10 @@
     },
     {
       "teamId": 12,
-      "expectedWins": 8.023772306507453,
+      "expectedWins": 8.589753992622718,
       "total": {
-        "games": 12,
-        "wins": 9,
+        "games": 13,
+        "wins": 10,
         "losses": 3,
         "ties": 0
       },
@@ -267,8 +267,8 @@
         "ties": 0
       },
       "neutralSiteGames": {
-        "games": 0,
-        "wins": 0,
+        "games": 1,
+        "wins": 1,
         "losses": 0,
         "ties": 0
       }
@@ -3301,11 +3301,11 @@
     },
     {
       "teamId": 150,
-      "expectedWins": 7.214224576950073,
+      "expectedWins": 7.648242890834808,
       "total": {
-        "games": 12,
+        "games": 13,
         "wins": 7,
-        "losses": 5,
+        "losses": 6,
         "ties": 0
       },
       "conferenceGames": {
@@ -3327,9 +3327,9 @@
         "ties": 0
       },
       "neutralSiteGames": {
-        "games": 0,
+        "games": 1,
         "wins": 0,
-        "losses": 0,
+        "losses": 1,
         "ties": 0
       }
     },
@@ -5715,11 +5715,11 @@
     },
     {
       "teamId": 259,
-      "expectedWins": 5.8761506888549775,
+      "expectedWins": 5.962541407672688,
       "total": {
-        "games": 12,
+        "games": 13,
         "wins": 6,
-        "losses": 6,
+        "losses": 7,
         "ties": 0
       },
       "conferenceGames": {
@@ -5741,9 +5741,9 @@
         "ties": 0
       },
       "neutralSiteGames": {
-        "games": 0,
+        "games": 1,
         "wins": 0,
-        "losses": 0,
+        "losses": 1,
         "ties": 0
       }
     },
@@ -7313,10 +7313,10 @@
     },
     {
       "teamId": 349,
-      "expectedWins": 6.231970332562923,
+      "expectedWins": 7.1455796137452126,
       "total": {
-        "games": 12,
-        "wins": 7,
+        "games": 13,
+        "wins": 8,
         "losses": 5,
         "ties": 0
       },
@@ -7339,8 +7339,8 @@
         "ties": 0
       },
       "neutralSiteGames": {
-        "games": 1,
-        "wins": 1,
+        "games": 2,
+        "wins": 2,
         "losses": 0,
         "ties": 0
       }

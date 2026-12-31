@@ -76,9 +76,9 @@
       "conferenceGame": false,
       "neutralSite": true,
       "venueId": 3970,
-      "completed": false,
-      "homePoints": null,
-      "awayPoints": null,
+      "completed": true,
+      "homePoints": 35,
+      "awayPoints": 18,
       "notes": "College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl"
     },
     {
@@ -556,9 +556,9 @@
       "conferenceGame": false,
       "neutralSite": true,
       "venueId": 3810,
-      "completed": false,
-      "homePoints": null,
-      "awayPoints": null,
+      "completed": true,
+      "homePoints": 20,
+      "awayPoints": 27,
       "notes": "Liberty Mutual Music City Bowl"
     },
     {
@@ -591,7 +591,7 @@
       "completed": false,
       "homePoints": null,
       "awayPoints": null,
-      "notes": "Las Vegas Bowl"
+      "notes": "Las Vegas Bowl Presented by AWM"
     },
     {
       "id": 401874431,
